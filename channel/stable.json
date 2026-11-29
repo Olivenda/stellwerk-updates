@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b16-cd9d679",
- "build": 16,
+ "version": "b17-12a97b2",
+ "build": 17,
  "date": "2026-11-29",
- "commit": "cd9d679",
- "changelog": "Windows: weißes Fenster behoben (kein Vollbild in exakter Bildschirmgröße mehr, Fenster passt bei 125/150 % Skalierung), F11 Vollbild, start_fenster.bat und LIES_MICH.txt, mehr Angaben im stw_client.log",
- "manifest": "manifests/b16-cd9d679-windows-x64.json",
+ "commit": "12a97b2",
+ "changelog": "Umsehen mit Trackpad (MacBook): Ctrl/Option+Ziehen, zwei Finger seitlich, Pfeiltasten, Mausmodus mit ^ oder F10; Einstellungen Umseh-Art, Empfindlichkeit, Y umkehren",
+ "manifest": "manifests/b17-12a97b2-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b16-cd9d679",
-   "build": 16,
-   "manifest": "manifests/b16-cd9d679-windows-x64.json",
-   "sha256": "97ae0e19a2d948e59cf24c26fbcd77d15949330084f43965d57d1b938613575c",
-   "size": 104164285
+   "version": "b17-12a97b2",
+   "build": 17,
+   "manifest": "manifests/b17-12a97b2-windows-x64.json",
+   "sha256": "6ffc7f094da2b5b83a748b3bb723462f9128fd28b8cb0f138ab76ba4bfce5954",
+   "size": 104188349
   }
  },
  "history": [
+  {
+   "build": 17,
+   "version": "b17-12a97b2",
+   "date": "2026-11-29",
+   "changelog": "Umsehen mit Trackpad (MacBook): Ctrl/Option+Ziehen, zwei Finger seitlich, Pfeiltasten, Mausmodus mit ^ oder F10; Einstellungen Umseh-Art, Empfindlichkeit, Y umkehren"
+  },
   {
    "build": 16,
    "version": "b16-cd9d679",
