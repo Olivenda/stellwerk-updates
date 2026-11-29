@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b7-576c770",
- "build": 7,
+ "version": "b12-5a7da1c",
+ "build": 12,
  "date": "2026-11-29",
- "commit": "576c770",
+ "commit": "5a7da1c",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -79,11 +79,32 @@
    "blobSize": 72612
   },
   {
+   "path": "assets/sounds/stoerung.mp3",
+   "size": 22360,
+   "sha256": "73774dc94f95eee77117f5ceff9c96f98c61406de0ab3acaa754d6e5cc0c4a62",
+   "blob": "blobs/73/73774dc94f95eee77117f5ceff9c96f98c61406de0ab3acaa754d6e5cc0c4a62.gz",
+   "blobSize": 21537
+  },
+  {
+   "path": "assets/sounds/zb_zwang.mp3",
+   "size": 54712,
+   "sha256": "036f7e66cd9dd732fd95d33e46e6e8762b7b749b5fe21db64ab431b4537c639e",
+   "blob": "blobs/03/036f7e66cd9dd732fd95d33e46e6e8762b7b749b5fe21db64ab431b4537c639e.gz",
+   "blobSize": 53822
+  },
+  {
    "path": "assets/sounds/zugbeeinflussung.mp3",
    "size": 46219,
    "sha256": "515433bfc54ab574c4fe195e120b14bcce81b17752ef22c38f62235d32f93585",
    "blob": "blobs/51/515433bfc54ab574c4fe195e120b14bcce81b17752ef22c38f62235d32f93585.gz",
    "blobSize": 45353
+  },
+  {
+   "path": "assets/sounds/zugvorbereitung.mp3",
+   "size": 97624,
+   "sha256": "eb5c4b7ec6c87691ab11fa6427f5649052ccbb103ab1e36b670f2dee7d423315",
+   "blob": "blobs/eb/eb5c4b7ec6c87691ab11fa6427f5649052ccbb103ab1e36b670f2dee7d423315.gz",
+   "blobSize": 96315
   },
   {
    "path": "content/au_altenkirchen/IMPORT_NOTES.md",
@@ -514,24 +535,24 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 13626880,
-   "sha256": "41566f765123d77e34d731633d8e69b57108293fef47a508738e46e0a9a7e9a0",
-   "blob": "blobs/41/41566f765123d77e34d731633d8e69b57108293fef47a508738e46e0a9a7e9a0.gz",
-   "blobSize": 6192159
+   "size": 13913600,
+   "sha256": "76f7e412c612cca90912cd1f150e704bb69fb341648d7930b486a60584ebf565",
+   "blob": "blobs/76/76f7e412c612cca90912cd1f150e704bb69fb341648d7930b486a60584ebf565.gz",
+   "blobSize": 6329738
   },
   {
    "path": "stw_server.exe",
-   "size": 5518336,
-   "sha256": "d408582f616b4d25431f0093b08ec0504a418ff1a9638bd17c7a5f5122fffe2d",
-   "blob": "blobs/d4/d408582f616b4d25431f0093b08ec0504a418ff1a9638bd17c7a5f5122fffe2d.gz",
-   "blobSize": 2413102
+   "size": 5657600,
+   "sha256": "2dafe748933d2d317ceafedf11b1fa56ad58d37e3c3bc1cc7ad631230ef81bfa",
+   "blob": "blobs/2d/2dafe748933d2d317ceafedf11b1fa56ad58d37e3c3bc1cc7ad631230ef81bfa.gz",
+   "blobSize": 2478919
   },
   {
    "path": "stw_updater.exe",
    "size": 1650688,
-   "sha256": "713ddc2d91fd2983cfa98524e44e596b87a38954b4cc9b4cee8232757384dcce",
-   "blob": "blobs/71/713ddc2d91fd2983cfa98524e44e596b87a38954b4cc9b4cee8232757384dcce.gz",
-   "blobSize": 645855
+   "sha256": "55c20f8b706710b68937e4563203a614409baf9ea7973db0ebfd3e8a54ecc23a",
+   "blob": "blobs/55/55c20f8b706710b68937e4563203a614409baf9ea7973db0ebfd3e8a54ecc23a.gz",
+   "blobSize": 645856
   },
   {
    "path": "update_config.json",
@@ -542,10 +563,10 @@
   },
   {
    "path": "version.json",
-   "size": 172,
-   "sha256": "eefb7a5cd46dcafd7044a28fbb00f4489442bc70ea620e7056e651a57e61e054",
-   "blob": "blobs/ee/eefb7a5cd46dcafd7044a28fbb00f4489442bc70ea620e7056e651a57e61e054.gz",
-   "blobSize": 149
+   "size": 174,
+   "sha256": "ec8adb160ddfbe95fc3408d99e44b67804cbf14f6f781777ebc8d281d09231d4",
+   "blob": "blobs/ec/ec8adb160ddfbe95fc3408d99e44b67804cbf14f6f781777ebc8d281d09231d4.gz",
+   "blobSize": 150
   }
  ]
 }
