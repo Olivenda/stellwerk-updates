@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b2-2725237",
- "build": 2,
+ "version": "b3-5a6b9c6",
+ "build": 3,
  "date": "2026-11-29",
- "commit": "2725237",
- "changelog": "Ebula Test",
- "manifest": "manifests/b2-2725237-windows-x64.json",
+ "commit": "5a6b9c6",
+ "changelog": "Eingleisige Strecken zwischen Regionen (z. B. Altenkirchen–Ingelbach): Erlaubnistasten Anfordern/EaT/Ablehnen/Zurück im 2D, 3D und ESTW; Züge über Regionsgrenzen werden automatisch angenommen (kein Hängenbleiben mehr)",
+ "manifest": "manifests/b3-5a6b9c6-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b2-2725237",
-   "build": 2,
-   "manifest": "manifests/b2-2725237-windows-x64.json",
-   "sha256": "a448b421bf97306c3fc6b6b85f18adafa364fd1abe25524709e3083bb0c37e24",
-   "size": 25349713
+   "version": "b3-5a6b9c6",
+   "build": 3,
+   "manifest": "manifests/b3-5a6b9c6-windows-x64.json",
+   "sha256": "407fd320c2f94c66ed40d10db514d165a0cf90c6c3552d21ef94f0fae3adb4b1",
+   "size": 25435217
   }
  },
  "history": [
+  {
+   "build": 3,
+   "version": "b3-5a6b9c6",
+   "date": "2026-11-29",
+   "changelog": "Eingleisige Strecken zwischen Regionen (z. B. Altenkirchen–Ingelbach): Erlaubnistasten Anfordern/EaT/Ablehnen/Zurück im 2D, 3D und ESTW; Züge über Regionsgrenzen werden automatisch angenommen (kein Hängenbleiben mehr)"
+  },
   {
    "build": 2,
    "version": "b2-2725237",
