@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b3-5a6b9c6",
- "build": 3,
+ "version": "b4-f9f7b67",
+ "build": 4,
  "date": "2026-11-29",
- "commit": "5a6b9c6",
- "changelog": "Eingleisige Strecken zwischen Regionen (z. B. Altenkirchen–Ingelbach): Erlaubnistasten Anfordern/EaT/Ablehnen/Zurück im 2D, 3D und ESTW; Züge über Regionsgrenzen werden automatisch angenommen (kein Hängenbleiben mehr)",
- "manifest": "manifests/b3-5a6b9c6-windows-x64.json",
+ "commit": "f9f7b67",
+ "changelog": "Stellwerk bauen: Weichen rasten zuverlässig ein (bei jedem Zoom, alle Richtungen, Snap-Anzeige), Punkte lassen sich auf Gleise/Knoten ziehen; Mittelbahnsteig kleiner im Editor und geht nicht mehr verloren",
+ "manifest": "manifests/b4-f9f7b67-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b3-5a6b9c6",
-   "build": 3,
-   "manifest": "manifests/b3-5a6b9c6-windows-x64.json",
-   "sha256": "407fd320c2f94c66ed40d10db514d165a0cf90c6c3552d21ef94f0fae3adb4b1",
-   "size": 25435217
+   "version": "b4-f9f7b67",
+   "build": 4,
+   "manifest": "manifests/b4-f9f7b67-windows-x64.json",
+   "sha256": "96adaff6a9929da17bc12a6ba28f1a4df0752a86f530695f1e6b727ffff60cb7",
+   "size": 25479249
   }
  },
  "history": [
+  {
+   "build": 4,
+   "version": "b4-f9f7b67",
+   "date": "2026-11-29",
+   "changelog": "Stellwerk bauen: Weichen rasten zuverlässig ein (bei jedem Zoom, alle Richtungen, Snap-Anzeige), Punkte lassen sich auf Gleise/Knoten ziehen; Mittelbahnsteig kleiner im Editor und geht nicht mehr verloren"
+  },
   {
    "build": 3,
    "version": "b3-5a6b9c6",
