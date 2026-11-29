@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b14-c31dca3",
- "build": 14,
+ "version": "b15-ee33d37",
+ "build": 15,
  "date": "2026-11-29",
- "commit": "c31dca3",
- "changelog": "Bahnübergänge über mehrere Gleise: im Baumodus über Gleise ziehen oder erweitern, ein BÜ mit gemeinsamer Sicherung (zu, solange auf irgendeinem Gleis ein Zug kommt), 2D/3D/EBuLa",
- "manifest": "manifests/b14-c31dca3-windows-x64.json",
+ "commit": "ee33d37",
+ "changelog": "Stellwerksraum: Fenster links/rechts, Fenster zu öffnen (gekippt/offen), Heizung mit Thermostat, Tür-Grafikfehler behoben, ESTW-Räume mit Fenster zu den Gleisen. Baumodus: Stellwerksgebäude steht genau dort, wo man es loslässt (2D und 3D gleich), Warnung statt Verschieben",
+ "manifest": "manifests/b15-ee33d37-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b14-c31dca3",
-   "build": 14,
-   "manifest": "manifests/b14-c31dca3-windows-x64.json",
-   "sha256": "9eaa9fbcc6e37df15a654ab99abee96cf5cb0bd0e7e0140149e9f80fdd3963b1",
-   "size": 104054934
+   "version": "b15-ee33d37",
+   "build": 15,
+   "manifest": "manifests/b15-ee33d37-windows-x64.json",
+   "sha256": "4f5c2466d2154fbcc70abef05d30d195865b7c330f0ae8af377ad4d19dc61718",
+   "size": 104151190
   }
  },
  "history": [
+  {
+   "build": 15,
+   "version": "b15-ee33d37",
+   "date": "2026-11-29",
+   "changelog": "Stellwerksraum: Fenster links/rechts, Fenster zu öffnen (gekippt/offen), Heizung mit Thermostat, Tür-Grafikfehler behoben, ESTW-Räume mit Fenster zu den Gleisen. Baumodus: Stellwerksgebäude steht genau dort, wo man es loslässt (2D und 3D gleich), Warnung statt Verschieben"
+  },
   {
    "build": 14,
    "version": "b14-c31dca3",
