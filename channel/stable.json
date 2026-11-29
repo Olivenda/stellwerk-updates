@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b18-dea8754",
- "build": 18,
+ "version": "b19-8d66b5f",
+ "build": 19,
  "date": "2026-11-29",
- "commit": "dea8754",
- "changelog": "3D-Stelltisch: Signal-Symbole überlappen nicht mehr (Vorsignale neben Hauptsignalen, Schilder und Gleis-Tafeln frei)",
- "manifest": "manifests/b18-dea8754-windows-x64.json",
+ "commit": "8d66b5f",
+ "changelog": "Weltkarte lädt schneller (Simulation ca. 22 % weniger Rechenaufwand) und zeigt Fortschrittsbalken mit Restzeit",
+ "manifest": "manifests/b19-8d66b5f-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b18-dea8754",
-   "build": 18,
-   "manifest": "manifests/b18-dea8754-windows-x64.json",
-   "sha256": "539a740bddb2ebda56fe64e56d1aaf5bcda418150b8ce0e2c3dcfa38c85e8ca6",
-   "size": 104196541
+   "version": "b19-8d66b5f",
+   "build": 19,
+   "manifest": "manifests/b19-8d66b5f-windows-x64.json",
+   "sha256": "16b8f3a5bb1bd8e38cf55abdf91eaced356c25da8b96fc82c01f27985e708269",
+   "size": 104208317
   }
  },
  "history": [
+  {
+   "build": 19,
+   "version": "b19-8d66b5f",
+   "date": "2026-11-29",
+   "changelog": "Weltkarte lädt schneller (Simulation ca. 22 % weniger Rechenaufwand) und zeigt Fortschrittsbalken mit Restzeit"
+  },
   {
    "build": 18,
    "version": "b18-dea8754",
