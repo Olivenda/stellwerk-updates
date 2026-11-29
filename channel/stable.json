@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b9-483a690",
- "build": 9,
+ "version": "b10-2ba53df",
+ "build": 10,
  "date": "2026-11-29",
- "commit": "483a690",
- "changelog": "2D-Stelltisch in Reihen: sauberer gemeinsamer Hintergrund, Felder nicht mehr zerschnitten, Schilder bleiben in ihrer Reihe, Übersicht pro Reihe; 3D-Signale und Schilder auf echte DB-Maße verkleinert",
- "manifest": "manifests/b9-483a690-windows-x64.json",
+ "commit": "2ba53df",
+ "changelog": "Stellwerk bauen: Menü Vs-Bezug bei Hp+Vs-Signalen und Vorsignalen (automatisch oder bestimmtes Hauptsignal, Auswahl auch im Gleisbild, Pfeile zeigen den Bezug)",
+ "manifest": "manifests/b10-2ba53df-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b9-483a690",
-   "build": 9,
-   "manifest": "manifests/b9-483a690-windows-x64.json",
-   "sha256": "d126996c635675440bf69670b136dfc245151f62f7af3412556f52fbfff2ed73",
-   "size": 103527572
+   "version": "b10-2ba53df",
+   "build": 10,
+   "manifest": "manifests/b10-2ba53df-windows-x64.json",
+   "sha256": "64c0d03544292c7b3615b0c9803b405cecc8223c62bae4387d1feef384fffdd9",
+   "size": 103573654
   }
  },
  "history": [
+  {
+   "build": 10,
+   "version": "b10-2ba53df",
+   "date": "2026-11-29",
+   "changelog": "Stellwerk bauen: Menü Vs-Bezug bei Hp+Vs-Signalen und Vorsignalen (automatisch oder bestimmtes Hauptsignal, Auswahl auch im Gleisbild, Pfeile zeigen den Bezug)"
+  },
   {
    "build": 9,
    "version": "b9-483a690",
