@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "product": "StellwerkUndStrecke",
+ "channel": "stable",
+ "version": "b1-968421d",
+ "build": 1,
+ "date": "2026-11-29",
+ "commit": "968421d",
+ "changelog": "Erste Version über GitHub: Weltkarte mit allen Regionen im Detail, durchgehende Züge, Baustellen (DB InfraGO), EBuLa mit echten Kilometern, 2D-Stelltisch in Reihen, sicherer Grafikmodus",
+ "manifest": "manifests/b1-968421d-windows-x64.json",
+ "platforms": {
+  "windows-x64": {
+   "version": "b1-968421d",
+   "build": 1,
+   "manifest": "manifests/b1-968421d-windows-x64.json",
+   "sha256": "612d2b7daab0d606d89db516370d823a8e434ff05e3e99c4ac973233d7440342",
+   "size": 25349713
+  }
+ },
+ "history": [
+  {
+   "build": 1,
+   "version": "b1-968421d",
+   "date": "2026-11-29",
+   "changelog": "Erste Version über GitHub: Weltkarte mit allen Regionen im Detail, durchgehende Züge, Baustellen (DB InfraGO), EBuLa mit echten Kilometern, 2D-Stelltisch in Reihen, sicherer Grafikmodus"
+  }
+ ]
+}
