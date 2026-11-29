@@ -1,13 +1,20 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b11-f9f1201",
- "build": 11,
+ "version": "b16-cd9d679",
+ "build": 16,
  "date": "2026-11-29",
- "commit": "f9f1201",
+ "commit": "cd9d679",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
+  {
+   "path": "LIES_MICH.txt",
+   "size": 1552,
+   "sha256": "22dba5216366dd698f1026faefb1d66e82fbf670e3b99cbac518e0456ba1b0a6",
+   "blob": "blobs/22/22dba5216366dd698f1026faefb1d66e82fbf670e3b99cbac518e0456ba1b0a6.gz",
+   "blobSize": 857
+  },
   {
    "path": "assets/fonts/Barlow-Regular.ttf",
    "size": 150392,
@@ -527,6 +534,13 @@
    "blobSize": 118
   },
   {
+   "path": "start_fenster.bat",
+   "size": 279,
+   "sha256": "878e39d792926901db94d646664cd30ca92abd4e57ef3d3d69899f1df5ae52f8",
+   "blob": "blobs/87/878e39d792926901db94d646664cd30ca92abd4e57ef3d3d69899f1df5ae52f8.gz",
+   "blobSize": 233
+  },
+  {
    "path": "start_software.bat",
    "size": 265,
    "sha256": "8f8c8e11eb4ac1f0bc51e363cdc6b83c2ba9473eeb821877476857efb02a5872",
@@ -535,24 +549,24 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 13813760,
-   "sha256": "fc5c76a4f4096e73fe0ede722c47f1c6562d9faea05f9b5d0ce86589b636219b",
-   "blob": "blobs/fc/fc5c76a4f4096e73fe0ede722c47f1c6562d9faea05f9b5d0ce86589b636219b.gz",
-   "blobSize": 6279471
+   "size": 14113792,
+   "sha256": "c334fa6b9c4998e4c430232cdc4f34c5b2c9f94ee851286e50ea50260eb11ac9",
+   "blob": "blobs/c3/c334fa6b9c4998e4c430232cdc4f34c5b2c9f94ee851286e50ea50260eb11ac9.gz",
+   "blobSize": 6430157
   },
   {
    "path": "stw_server.exe",
-   "size": 5611008,
-   "sha256": "3d63b6f914afa3435351fd216b0949a344a2b8ead958e30025f05035fe4e8743",
-   "blob": "blobs/3d/3d63b6f914afa3435351fd216b0949a344a2b8ead958e30025f05035fe4e8743.gz",
-   "blobSize": 2455613
+   "size": 5693440,
+   "sha256": "e7efe4d1679e5ae935ea3db349c0f155129194176ca8927d05f8bebb41c99616",
+   "blob": "blobs/e7/e7efe4d1679e5ae935ea3db349c0f155129194176ca8927d05f8bebb41c99616.gz",
+   "blobSize": 2497621
   },
   {
    "path": "stw_updater.exe",
    "size": 1650688,
-   "sha256": "d8c99c739aacb718163cf2f303be3dafa6d29a3ed47b5c372d6c675dc5d5e7e7",
-   "blob": "blobs/d8/d8c99c739aacb718163cf2f303be3dafa6d29a3ed47b5c372d6c675dc5d5e7e7.gz",
-   "blobSize": 645855
+   "sha256": "562d1d8fa9eb83c6c7129e8d97e577b1ced1b510df1f26bd33db08777427d165",
+   "blob": "blobs/56/562d1d8fa9eb83c6c7129e8d97e577b1ced1b510df1f26bd33db08777427d165.gz",
+   "blobSize": 645856
   },
   {
    "path": "update_config.json",
@@ -564,8 +578,8 @@
   {
    "path": "version.json",
    "size": 174,
-   "sha256": "2f6366f4222c0a9397c1e02b0e0fac3796ffb9cffdd7df0bc247dfc8094462e1",
-   "blob": "blobs/2f/2f6366f4222c0a9397c1e02b0e0fac3796ffb9cffdd7df0bc247dfc8094462e1.gz",
+   "sha256": "cfe98e845609838a9ca15a604b75b0db08021106a29ee80f4c32f6d826bb270e",
+   "blob": "blobs/cf/cfe98e845609838a9ca15a604b75b0db08021106a29ee80f4c32f6d826bb270e.gz",
    "blobSize": 149
   }
  ]
