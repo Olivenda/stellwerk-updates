@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b12-5a7da1c",
- "build": 12,
+ "version": "b13-1828530",
+ "build": 13,
  "date": "2026-11-29",
- "commit": "5a7da1c",
- "changelog": "Stellwerk bauen: eigene Reihen (Zeilenumbruch) für 2D und 3D-Stelltisch – Schnitte setzen, Reihenfolge, Vorschau, Prüfung",
- "manifest": "manifests/b12-5a7da1c-windows-x64.json",
+ "commit": "1828530",
+ "changelog": "Zugmodelle: keine Löcher mehr zwischen IC-/Dosto-Wagen und bei Triebwagen-Übergängen (RB, VT, LINT, S-Bahn), geschlossene Kohleladung, Container nicht mehr ineinander, größere Schlusslichter",
+ "manifest": "manifests/b13-1828530-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b12-5a7da1c",
-   "build": 12,
-   "manifest": "manifests/b12-5a7da1c-windows-x64.json",
-   "sha256": "bde129a682171d381eae882724b0fb58fddb797759b3c60647bbb93600cfead8",
-   "size": 103926422
+   "version": "b13-1828530",
+   "build": 13,
+   "manifest": "manifests/b13-1828530-windows-x64.json",
+   "sha256": "a39cd771657c5c06ee454809120a1cab1414f994059a6e859667a729edf329e5",
+   "size": 103931542
   }
  },
  "history": [
+  {
+   "build": 13,
+   "version": "b13-1828530",
+   "date": "2026-11-29",
+   "changelog": "Zugmodelle: keine Löcher mehr zwischen IC-/Dosto-Wagen und bei Triebwagen-Übergängen (RB, VT, LINT, S-Bahn), geschlossene Kohleladung, Container nicht mehr ineinander, größere Schlusslichter"
+  },
   {
    "build": 12,
    "version": "b12-5a7da1c",
