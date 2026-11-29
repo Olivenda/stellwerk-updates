@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b17-12a97b2",
- "build": 17,
+ "version": "b18-dea8754",
+ "build": 18,
  "date": "2026-11-29",
- "commit": "12a97b2",
- "changelog": "Umsehen mit Trackpad (MacBook): Ctrl/Option+Ziehen, zwei Finger seitlich, Pfeiltasten, Mausmodus mit ^ oder F10; Einstellungen Umseh-Art, Empfindlichkeit, Y umkehren",
- "manifest": "manifests/b17-12a97b2-windows-x64.json",
+ "commit": "dea8754",
+ "changelog": "3D-Stelltisch: Signal-Symbole überlappen nicht mehr (Vorsignale neben Hauptsignalen, Schilder und Gleis-Tafeln frei)",
+ "manifest": "manifests/b18-dea8754-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b17-12a97b2",
-   "build": 17,
-   "manifest": "manifests/b17-12a97b2-windows-x64.json",
-   "sha256": "6ffc7f094da2b5b83a748b3bb723462f9128fd28b8cb0f138ab76ba4bfce5954",
-   "size": 104188349
+   "version": "b18-dea8754",
+   "build": 18,
+   "manifest": "manifests/b18-dea8754-windows-x64.json",
+   "sha256": "539a740bddb2ebda56fe64e56d1aaf5bcda418150b8ce0e2c3dcfa38c85e8ca6",
+   "size": 104196541
   }
  },
  "history": [
+  {
+   "build": 18,
+   "version": "b18-dea8754",
+   "date": "2026-11-29",
+   "changelog": "3D-Stelltisch: Signal-Symbole überlappen nicht mehr (Vorsignale neben Hauptsignalen, Schilder und Gleis-Tafeln frei)"
+  },
   {
    "build": 17,
    "version": "b17-12a97b2",
