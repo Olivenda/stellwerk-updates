@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b13-1828530",
- "build": 13,
+ "version": "b14-c31dca3",
+ "build": 14,
  "date": "2026-11-29",
- "commit": "1828530",
- "changelog": "Zugmodelle: keine Löcher mehr zwischen IC-/Dosto-Wagen und bei Triebwagen-Übergängen (RB, VT, LINT, S-Bahn), geschlossene Kohleladung, Container nicht mehr ineinander, größere Schlusslichter",
- "manifest": "manifests/b13-1828530-windows-x64.json",
+ "commit": "c31dca3",
+ "changelog": "Bahnübergänge über mehrere Gleise: im Baumodus über Gleise ziehen oder erweitern, ein BÜ mit gemeinsamer Sicherung (zu, solange auf irgendeinem Gleis ein Zug kommt), 2D/3D/EBuLa",
+ "manifest": "manifests/b14-c31dca3-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b13-1828530",
-   "build": 13,
-   "manifest": "manifests/b13-1828530-windows-x64.json",
-   "sha256": "a39cd771657c5c06ee454809120a1cab1414f994059a6e859667a729edf329e5",
-   "size": 103931542
+   "version": "b14-c31dca3",
+   "build": 14,
+   "manifest": "manifests/b14-c31dca3-windows-x64.json",
+   "sha256": "9eaa9fbcc6e37df15a654ab99abee96cf5cb0bd0e7e0140149e9f80fdd3963b1",
+   "size": 104054934
   }
  },
  "history": [
+  {
+   "build": 14,
+   "version": "b14-c31dca3",
+   "date": "2026-11-29",
+   "changelog": "Bahnübergänge über mehrere Gleise: im Baumodus über Gleise ziehen oder erweitern, ein BÜ mit gemeinsamer Sicherung (zu, solange auf irgendeinem Gleis ein Zug kommt), 2D/3D/EBuLa"
+  },
   {
    "build": 13,
    "version": "b13-1828530",
