@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b1-968421d",
- "build": 1,
+ "version": "b6-a34e694",
+ "build": 6,
  "date": "2026-11-29",
- "commit": "968421d",
+ "commit": "a34e694",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -464,6 +464,41 @@
    "blobSize": 218
   },
   {
+   "path": "software/LICENSE-mesa-dist-win.txt",
+   "size": 1090,
+   "sha256": "9cd0121dc070f0ac65c1fc266bee74bdbbc22cea4210ae72ae0c1f076448d4cc",
+   "blob": "blobs/9c/9cd0121dc070f0ac65c1fc266bee74bdbbc22cea4210ae72ae0c1f076448d4cc.gz",
+   "blobSize": 663
+  },
+  {
+   "path": "software/LIZENZ.txt",
+   "size": 2170,
+   "sha256": "54ec4a48ce02a79020d002d25c623c92e0b9ff9ad157646ad85546cbdb422f91",
+   "blob": "blobs/54/54ec4a48ce02a79020d002d25c623c92e0b9ff9ad157646ad85546cbdb422f91.gz",
+   "blobSize": 1233
+  },
+  {
+   "path": "software/VERSION.txt",
+   "size": 230,
+   "sha256": "10c4e12f102a547ea6ffd057df8b5d6445762ccdf2ef31df14ee1fbf2c6ee2f4",
+   "blob": "blobs/10/10c4e12f102a547ea6ffd057df8b5d6445762ccdf2ef31df14ee1fbf2c6ee2f4.gz",
+   "blobSize": 196
+  },
+  {
+   "path": "software/libgallium_wgl.dll",
+   "size": 77694464,
+   "sha256": "240a95c244906d19ada0b78fa949589e14417bcea2bfa8034be0320da323530c",
+   "blob": "blobs/24/240a95c244906d19ada0b78fa949589e14417bcea2bfa8034be0320da323530c.gz",
+   "blobSize": 28967914
+  },
+  {
+   "path": "software/opengl32.dll",
+   "size": 113152,
+   "sha256": "281cf35807658dad1b9ec42f621b3b710a7d02da2057a6f8db3e5d0df333d788",
+   "blob": "blobs/28/281cf35807658dad1b9ec42f621b3b710a7d02da2057a6f8db3e5d0df333d788.gz",
+   "blobSize": 26894
+  },
+  {
    "path": "start.bat",
    "size": 107,
    "sha256": "1812149b3ec0c240e1d9d37de67b638f9a00b68cceb89f7e6dfd4ee2755c37ee",
@@ -471,25 +506,32 @@
    "blobSize": 118
   },
   {
+   "path": "start_software.bat",
+   "size": 265,
+   "sha256": "8f8c8e11eb4ac1f0bc51e363cdc6b83c2ba9473eeb821877476857efb02a5872",
+   "blob": "blobs/8f/8f8c8e11eb4ac1f0bc51e363cdc6b83c2ba9473eeb821877476857efb02a5872.gz",
+   "blobSize": 220
+  },
+  {
    "path": "stw_client.exe",
-   "size": 13495296,
-   "sha256": "fd7226f326ea89ec3b0b626ef8fa406ba730f028a458ecd9f5230b40a7290e23",
-   "blob": "blobs/fd/fd7226f326ea89ec3b0b626ef8fa406ba730f028a458ecd9f5230b40a7290e23.gz",
-   "blobSize": 6127306
+   "size": 13626880,
+   "sha256": "09383a8b23fa6688b1cb2b3e523c0a6d083aadf778b486907723a8e765b5cc34",
+   "blob": "blobs/09/09383a8b23fa6688b1cb2b3e523c0a6d083aadf778b486907723a8e765b5cc34.gz",
+   "blobSize": 6192391
   },
   {
    "path": "stw_server.exe",
-   "size": 5485568,
-   "sha256": "713cfeb957592ef2a6d2def0b61d6ce2c0449127e1cde9bc10ddc4e0cda0cfdb",
-   "blob": "blobs/71/713cfeb957592ef2a6d2def0b61d6ce2c0449127e1cde9bc10ddc4e0cda0cfdb.gz",
-   "blobSize": 2397319
+   "size": 5518848,
+   "sha256": "517cccb401e9b82e70b9e7fcc7b7f3f6c114f7f80c24f218705b6195cb70c8be",
+   "blob": "blobs/51/517cccb401e9b82e70b9e7fcc7b7f3f6c114f7f80c24f218705b6195cb70c8be.gz",
+   "blobSize": 2413357
   },
   {
    "path": "stw_updater.exe",
    "size": 1650688,
-   "sha256": "23692ab503c7a495c99fcdec90db7806e9d97851807359dd13bf03e7fa553d3b",
-   "blob": "blobs/23/23692ab503c7a495c99fcdec90db7806e9d97851807359dd13bf03e7fa553d3b.gz",
-   "blobSize": 645855
+   "sha256": "e4b37da7955acfb92a6919c5ce4ef2202e91ab916279f5e0abedb905870c5288",
+   "blob": "blobs/e4/e4b37da7955acfb92a6919c5ce4ef2202e91ab916279f5e0abedb905870c5288.gz",
+   "blobSize": 645856
   },
   {
    "path": "update_config.json",
@@ -501,9 +543,9 @@
   {
    "path": "version.json",
    "size": 172,
-   "sha256": "b069776f1e2b1fa53e703c59d2679f38e197f6b5e36e8b96b2e71de0adcf2202",
-   "blob": "blobs/b0/b069776f1e2b1fa53e703c59d2679f38e197f6b5e36e8b96b2e71de0adcf2202.gz",
-   "blobSize": 149
+   "sha256": "3d17970144a3915ea818acbfa76da095d2fb7ea0c3a3ec28c899985a88ca1589",
+   "blob": "blobs/3d/3d17970144a3915ea818acbfa76da095d2fb7ea0c3a3ec28c899985a88ca1589.gz",
+   "blobSize": 148
   }
  ]
 }

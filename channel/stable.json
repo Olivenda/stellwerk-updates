@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b5-f9f7b67",
- "build": 5,
+ "version": "b6-a34e694",
+ "build": 6,
  "date": "2026-11-29",
- "commit": "f9f7b67",
- "changelog": "weichen fix",
- "manifest": "manifests/b5-f9f7b67-windows-x64.json",
+ "commit": "a34e694",
+ "changelog": "Windows: kein weißes Fenster mehr beim Start (Laden im Hintergrund mit Ladeanzeige, randloses Vollbild, automatischer Rückfall sicherer Modus -> Software-Grafik, start_software.bat, Einstellung Grafik: Software); Mausklicks bei 125/150 % Skalierung korrekt; Startprotokoll in stw_client.log",
+ "manifest": "manifests/b6-a34e694-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b5-f9f7b67",
-   "build": 5,
-   "manifest": "manifests/b5-f9f7b67-windows-x64.json",
-   "sha256": "db6c79d85d3f5c67840085496abf1f212fe7b105816ef32e5cd776c5e57c07a1",
-   "size": 25479249
+   "version": "b6-a34e694",
+   "build": 6,
+   "manifest": "manifests/b6-a34e694-windows-x64.json",
+   "sha256": "6b9750381be9666cae421b0b5cb02db11be9a31b7d05c17a4cd1346736df35fd",
+   "size": 103325948
   }
  },
  "history": [
+  {
+   "build": 6,
+   "version": "b6-a34e694",
+   "date": "2026-11-29",
+   "changelog": "Windows: kein weißes Fenster mehr beim Start (Laden im Hintergrund mit Ladeanzeige, randloses Vollbild, automatischer Rückfall sicherer Modus -> Software-Grafik, start_software.bat, Einstellung Grafik: Software); Mausklicks bei 125/150 % Skalierung korrekt; Startprotokoll in stw_client.log"
+  },
   {
    "build": 5,
    "version": "b5-f9f7b67",
