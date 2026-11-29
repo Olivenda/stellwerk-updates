@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b7-576c770",
- "build": 7,
+ "version": "b8-cf5ee98",
+ "build": 8,
  "date": "2026-11-29",
- "commit": "576c770",
- "changelog": "Echte Zugnummern statt 8001/70001 (RB 90 616xx, RB 96 618xx, RB 95, RE 99, S 12/S 19, Lahntalbahn u. a. nach VRM-Fahrplanbuch 2026); Sonderzüge DPE/Lz/Gz mit realistischen Nummern",
- "manifest": "manifests/b7-576c770-windows-x64.json",
+ "commit": "cf5ee98",
+ "changelog": "Neue Sounds: Zwangsbremsung Zugbeeinflussung (PZB/LZB) im Führerstand, Störungston im Stellwerk, Zugvorbereitungsmeldung (neu: Züge melden sich 3 min vor Abfahrt im Zugmeldebuch); Einstellung Audio > Meldetöne Stellwerk",
+ "manifest": "manifests/b8-cf5ee98-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b7-576c770",
-   "build": 7,
-   "manifest": "manifests/b7-576c770-windows-x64.json",
-   "sha256": "7951a17b92300c9814418743f0cd6668ec1873de09dff3aeb73927b5e4063d40",
-   "size": 103325740
+   "version": "b8-cf5ee98",
+   "build": 8,
+   "manifest": "manifests/b8-cf5ee98-windows-x64.json",
+   "sha256": "00a63d3f72a9b05da3040c43a861db1c74e7a14e4452d62bd4f9fb680ddfdee4",
+   "size": 103519380
   }
  },
  "history": [
+  {
+   "build": 8,
+   "version": "b8-cf5ee98",
+   "date": "2026-11-29",
+   "changelog": "Neue Sounds: Zwangsbremsung Zugbeeinflussung (PZB/LZB) im Führerstand, Störungston im Stellwerk, Zugvorbereitungsmeldung (neu: Züge melden sich 3 min vor Abfahrt im Zugmeldebuch); Einstellung Audio > Meldetöne Stellwerk"
+  },
   {
    "build": 7,
    "version": "b7-576c770",
