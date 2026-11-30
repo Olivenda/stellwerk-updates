@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b26-ac104a0",
- "build": 26,
+ "version": "b27-17ddfb0",
+ "build": 27,
  "date": "2026-11-30",
- "commit": "ac104a0",
- "changelog": "Mehrspieler: Positionen in Steuerbezirken anfragen, anbieten und zurückgeben (z. B. Niederschelden von Siegen Hbf übernehmen); geteilte Bezirke arbeiten mit echter Zugmeldung zwischen den Spielern",
- "manifest": "manifests/b26-ac104a0-windows-x64.json",
+ "commit": "17ddfb0",
+ "changelog": "Zugnummern nur noch in den Zugnummernfeldern (Fortschaltung von Feld zu Feld) in 2D, 3D-Stelltisch und ESTW; Einstellung Grafik → Anzeige für die alte Anzeige am Zug",
+ "manifest": "manifests/b27-17ddfb0-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b26-ac104a0",
-   "build": 26,
-   "manifest": "manifests/b26-ac104a0-windows-x64.json",
-   "sha256": "e1a6b5e454bbb32c89e2c1cb0708e58c6045214cd6a05bbe5bf4d02b8949f37e",
-   "size": 104537834
+   "version": "b27-17ddfb0",
+   "build": 27,
+   "manifest": "manifests/b27-17ddfb0-windows-x64.json",
+   "sha256": "66d059ec2a2ea8ceda90615530ed91d3de62a1e72519fd9e489f73d0d33372b9",
+   "size": 104601834
   }
  },
  "history": [
+  {
+   "build": 27,
+   "version": "b27-17ddfb0",
+   "date": "2026-11-30",
+   "changelog": "Zugnummern nur noch in den Zugnummernfeldern (Fortschaltung von Feld zu Feld) in 2D, 3D-Stelltisch und ESTW; Einstellung Grafik → Anzeige für die alte Anzeige am Zug"
+  },
   {
    "build": 26,
    "version": "b26-ac104a0",
@@ -131,12 +137,6 @@
    "version": "b8-cf5ee98",
    "date": "2026-11-29",
    "changelog": "Neue Sounds: Zwangsbremsung Zugbeeinflussung (PZB/LZB) im Führerstand, Störungston im Stellwerk, Zugvorbereitungsmeldung (neu: Züge melden sich 3 min vor Abfahrt im Zugmeldebuch); Einstellung Audio > Meldetöne Stellwerk"
-  },
-  {
-   "build": 7,
-   "version": "b7-576c770",
-   "date": "2026-11-29",
-   "changelog": "Echte Zugnummern statt 8001/70001 (RB 90 616xx, RB 96 618xx, RB 95, RE 99, S 12/S 19, Lahntalbahn u. a. nach VRM-Fahrplanbuch 2026); Sonderzüge DPE/Lz/Gz mit realistischen Nummern"
   }
  ]
 }
