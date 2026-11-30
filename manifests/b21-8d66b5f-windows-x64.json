@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b16-cd9d679",
- "build": 16,
- "date": "2026-11-29",
- "commit": "cd9d679",
+ "version": "b21-8d66b5f",
+ "build": 21,
+ "date": "2026-11-30",
+ "commit": "8d66b5f",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -549,24 +549,24 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 14113792,
-   "sha256": "c334fa6b9c4998e4c430232cdc4f34c5b2c9f94ee851286e50ea50260eb11ac9",
-   "blob": "blobs/c3/c334fa6b9c4998e4c430232cdc4f34c5b2c9f94ee851286e50ea50260eb11ac9.gz",
-   "blobSize": 6430157
+   "size": 14162432,
+   "sha256": "275db4189cd157a282a3695ac723c34cf706b0f9677a0f9103c717eb64e2d015",
+   "blob": "blobs/27/275db4189cd157a282a3695ac723c34cf706b0f9677a0f9103c717eb64e2d015.gz",
+   "blobSize": 6453063
   },
   {
    "path": "stw_server.exe",
-   "size": 5693440,
-   "sha256": "e7efe4d1679e5ae935ea3db349c0f155129194176ca8927d05f8bebb41c99616",
-   "blob": "blobs/e7/e7efe4d1679e5ae935ea3db349c0f155129194176ca8927d05f8bebb41c99616.gz",
-   "blobSize": 2497621
+   "size": 5697536,
+   "sha256": "7477a24e64383f94160ae1881d6fb54cc75a2956988f9d163dc47e8d5f255e9e",
+   "blob": "blobs/74/7477a24e64383f94160ae1881d6fb54cc75a2956988f9d163dc47e8d5f255e9e.gz",
+   "blobSize": 2499667
   },
   {
    "path": "stw_updater.exe",
    "size": 1650688,
-   "sha256": "562d1d8fa9eb83c6c7129e8d97e577b1ced1b510df1f26bd33db08777427d165",
-   "blob": "blobs/56/562d1d8fa9eb83c6c7129e8d97e577b1ced1b510df1f26bd33db08777427d165.gz",
-   "blobSize": 645856
+   "sha256": "069f70b0e373e2614ccf6f730e597c7af37b53d727211b0ae660421a8e288dc7",
+   "blob": "blobs/06/069f70b0e373e2614ccf6f730e597c7af37b53d727211b0ae660421a8e288dc7.gz",
+   "blobSize": 645855
   },
   {
    "path": "update_config.json",
@@ -578,9 +578,9 @@
   {
    "path": "version.json",
    "size": 174,
-   "sha256": "cfe98e845609838a9ca15a604b75b0db08021106a29ee80f4c32f6d826bb270e",
-   "blob": "blobs/cf/cfe98e845609838a9ca15a604b75b0db08021106a29ee80f4c32f6d826bb270e.gz",
-   "blobSize": 149
+   "sha256": "40e06a029250d8ac58a4e68f21a0cfee17802556fd52ca4932e97bab872bc7c8",
+   "blob": "blobs/40/40e06a029250d8ac58a4e68f21a0cfee17802556fd52ca4932e97bab872bc7c8.gz",
+   "blobSize": 150
   }
  ]
 }
