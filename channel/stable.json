@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b34-2335f46",
- "build": 34,
+ "version": "b35-e9d8326",
+ "build": 35,
  "date": "2026-11-30",
- "commit": "2335f46",
- "changelog": "Keine doppelten Signale mehr: Vorsignale am Hauptsignalmast zusammengeführt (Gießen, Dillenburg, Niederscheld, Hellertal), Duplikate entfernt; 3D-Signale stehen nicht mehr im Nachbargleis; Ks-Signal im Relaisstellwerk im Baumodus nur noch als Hinweis",
- "manifest": "manifests/b34-2335f46-windows-x64.json",
+ "commit": "e9d8326",
+ "changelog": "Performance: 3D-Stellwerksraum fast doppelt so schnell (Tiefen-Vorpass), 2D-Stelltisch und Zeitraffer gut doppelt so schnell, große Bahnhöfe in 3D schneller; Hoch rendert auf normalen Bildschirmen mit 1,5x statt 2x; neue Auto-Qualität senkt die 3D-Stufe automatisch bei Ruckeln (Einstellungen > Grafik)",
+ "manifest": "manifests/b35-e9d8326-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b34-2335f46",
-   "build": 34,
-   "manifest": "manifests/b34-2335f46-windows-x64.json",
-   "sha256": "4b30c57260897635a3ce5889b175a2daf3865fb007833040b180ba5dc8bbe3f5",
-   "size": 104860762
+   "version": "b35-e9d8326",
+   "build": 35,
+   "manifest": "manifests/b35-e9d8326-windows-x64.json",
+   "sha256": "73d03dbed7b11a6c70fef1763647834a00f7d457a15c67d95121ceb52db6c5c0",
+   "size": 104886362
   }
  },
  "history": [
+  {
+   "build": 35,
+   "version": "b35-e9d8326",
+   "date": "2026-11-30",
+   "changelog": "Performance: 3D-Stellwerksraum fast doppelt so schnell (Tiefen-Vorpass), 2D-Stelltisch und Zeitraffer gut doppelt so schnell, große Bahnhöfe in 3D schneller; Hoch rendert auf normalen Bildschirmen mit 1,5x statt 2x; neue Auto-Qualität senkt die 3D-Stufe automatisch bei Ruckeln (Einstellungen > Grafik)"
+  },
   {
    "build": 34,
    "version": "b34-2335f46",
@@ -131,12 +137,6 @@
    "version": "b16-cd9d679",
    "date": "2026-11-29",
    "changelog": "Windows: weißes Fenster behoben (kein Vollbild in exakter Bildschirmgröße mehr, Fenster passt bei 125/150 % Skalierung), F11 Vollbild, start_fenster.bat und LIES_MICH.txt, mehr Angaben im stw_client.log"
-  },
-  {
-   "build": 15,
-   "version": "b15-ee33d37",
-   "date": "2026-11-29",
-   "changelog": "Stellwerksraum: Fenster links/rechts, Fenster zu öffnen (gekippt/offen), Heizung mit Thermostat, Tür-Grafikfehler behoben, ESTW-Räume mit Fenster zu den Gleisen. Baumodus: Stellwerksgebäude steht genau dort, wo man es loslässt (2D und 3D gleich), Warnung statt Verschieben"
   }
  ]
 }
