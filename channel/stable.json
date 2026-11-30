@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b36-1103be6",
- "build": 36,
+ "version": "b37-0aa28a3",
+ "build": 37,
  "date": "2026-11-30",
- "commit": "1103be6",
- "changelog": "3D-Performance: große Bahnhöfe mehr als doppelt so schnell (Signallampen gebündelt gezeichnet, Sichtfeld-Culling, Detailgrenze korrigiert); leuchtende Signallinsen jetzt sichtbar",
- "manifest": "manifests/b36-1103be6-windows-x64.json",
+ "commit": "0aa28a3",
+ "changelog": "Multiplayer: deutlich weniger Lag – Zustandsmeldungen nur noch als Änderungen (~10x weniger Daten), Stellwerksaktionen erscheinen sofort bei allen Spielern",
+ "manifest": "manifests/b37-0aa28a3-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b36-1103be6",
-   "build": 36,
-   "manifest": "manifests/b36-1103be6-windows-x64.json",
-   "sha256": "1c698491ec20c2cee736c19224a9cc7b5812a2fab5a0f5482d88bee401e6f016",
-   "size": 104907354
+   "version": "b37-0aa28a3",
+   "build": 37,
+   "manifest": "manifests/b37-0aa28a3-windows-x64.json",
+   "sha256": "1943cd53888eeca74fef3a662ef2f253897b7dd5f377feab3bafdb469f2dcf9d",
+   "size": 104978010
   }
  },
  "history": [
+  {
+   "build": 37,
+   "version": "b37-0aa28a3",
+   "date": "2026-11-30",
+   "changelog": "Multiplayer: deutlich weniger Lag – Zustandsmeldungen nur noch als Änderungen (~10x weniger Daten), Stellwerksaktionen erscheinen sofort bei allen Spielern"
+  },
   {
    "build": 36,
    "version": "b36-1103be6",
@@ -131,12 +137,6 @@
    "version": "b18-dea8754",
    "date": "2026-11-29",
    "changelog": "3D-Stelltisch: Signal-Symbole überlappen nicht mehr (Vorsignale neben Hauptsignalen, Schilder und Gleis-Tafeln frei)"
-  },
-  {
-   "build": 17,
-   "version": "b17-12a97b2",
-   "date": "2026-11-29",
-   "changelog": "Umsehen mit Trackpad (MacBook): Ctrl/Option+Ziehen, zwei Finger seitlich, Pfeiltasten, Mausmodus mit ^ oder F10; Einstellungen Umseh-Art, Empfindlichkeit, Y umkehren"
   }
  ]
 }
