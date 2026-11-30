@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b29-235bd30",
- "build": 29,
+ "version": "b30-0afb588",
+ "build": 30,
  "date": "2026-11-30",
- "commit": "235bd30",
- "changelog": "Relais-Stelltisch 2D: Weichen ohne Lücken, kleinere Signale, runde Signaltasten mit schwarzem Rand mittig am Signal, feinere Gleisausleuchtung (neue Option: nur unter dem Zug)",
- "manifest": "manifests/b29-235bd30-windows-x64.json",
+ "commit": "0afb588",
+ "changelog": "Ganzer Steuerbezirk im 3D-Stellwerksraum: alle Stelltische nebeneinander (Relais) bzw. eine Lupe pro Stellwerk (ESTW); Platzwechsel mit Alt+1..N / Bild auf/ab; Option 'Im 3D-Stellwerksraum beginnen'",
+ "manifest": "manifests/b30-0afb588-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b29-235bd30",
-   "build": 29,
-   "manifest": "manifests/b29-235bd30-windows-x64.json",
-   "sha256": "eb30f8013f4670edebbc5459950966750f5df442b249ee2d147f5f99f28df880",
-   "size": 104658154
+   "version": "b30-0afb588",
+   "build": 30,
+   "manifest": "manifests/b30-0afb588-windows-x64.json",
+   "sha256": "6b4c5b1ddac7b3fee8325d5ea4f0e9660dba183a4f636628a179c3e72c31ab39",
+   "size": 104701162
   }
  },
  "history": [
+  {
+   "build": 30,
+   "version": "b30-0afb588",
+   "date": "2026-11-30",
+   "changelog": "Ganzer Steuerbezirk im 3D-Stellwerksraum: alle Stelltische nebeneinander (Relais) bzw. eine Lupe pro Stellwerk (ESTW); Platzwechsel mit Alt+1..N / Bild auf/ab; Option 'Im 3D-Stellwerksraum beginnen'"
+  },
   {
    "build": 29,
    "version": "b29-235bd30",
@@ -131,12 +137,6 @@
    "version": "b11-f9f1201",
    "date": "2026-11-29",
    "changelog": "Einfahranfragen: Züge, die in dein Stellwerk wollen (Streckenende, Nachbarregion, Start im Bahnhof), fragen an – blinkender Knopf mit Annehmen/Warten im 2D, 3D, ESTW (EINF/WART) und Zugmeldetelefon; Einstellung im Spiel-Tab"
-  },
-  {
-   "build": 10,
-   "version": "b10-2ba53df",
-   "date": "2026-11-29",
-   "changelog": "Stellwerk bauen: Menü Vs-Bezug bei Hp+Vs-Signalen und Vorsignalen (automatisch oder bestimmtes Hauptsignal, Auswahl auch im Gleisbild, Pfeile zeigen den Bezug)"
   }
  ]
 }
