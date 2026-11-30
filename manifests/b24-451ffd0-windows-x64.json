@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b19-8d66b5f",
- "build": 19,
- "date": "2026-11-29",
- "commit": "8d66b5f",
+ "version": "b24-451ffd0",
+ "build": 24,
+ "date": "2026-11-30",
+ "commit": "451ffd0",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -116,8 +116,8 @@
   {
    "path": "content/au_altenkirchen/IMPORT_NOTES.md",
    "size": 10790,
-   "sha256": "6305b8310300fa660b4092c7179dd7f7d2fb7c4a1def7a1691e5f9811688c53a",
-   "blob": "blobs/63/6305b8310300fa660b4092c7179dd7f7d2fb7c4a1def7a1691e5f9811688c53a.gz",
+   "sha256": "fb1b2cc996be802c34fa424b6ef0694ec4e2a1dff6799c51643504048e5d543d",
+   "blob": "blobs/fb/fb1b2cc996be802c34fa424b6ef0694ec4e2a1dff6799c51643504048e5d543d.gz",
    "blobSize": 3464
   },
   {
@@ -136,24 +136,24 @@
   },
   {
    "path": "content/au_altenkirchen/timetable.json",
-   "size": 19767,
-   "sha256": "c520658116b3a3998649ca1b574fbc6028b2c5e372937f6dd1057fdec55c81fb",
-   "blob": "blobs/c5/c520658116b3a3998649ca1b574fbc6028b2c5e372937f6dd1057fdec55c81fb.gz",
-   "blobSize": 1703
+   "size": 18666,
+   "sha256": "e4b96924e04a30a1d95d6e545afad062188c72271de6a785e0f8fed2fda14e5b",
+   "blob": "blobs/e4/e4b96924e04a30a1d95d6e545afad062188c72271de6a785e0f8fed2fda14e5b.gz",
+   "blobSize": 1779
   },
   {
    "path": "content/au_altenkirchen/timetables/reiseverkehr.json",
-   "size": 22748,
-   "sha256": "d89488a581de09b54d0a01396babc413615612c42d08b27e498d2e2b16295d0a",
-   "blob": "blobs/d8/d89488a581de09b54d0a01396babc413615612c42d08b27e498d2e2b16295d0a.gz",
-   "blobSize": 1560
+   "size": 21480,
+   "sha256": "aae9e3b1b140aeba4c84e87d6bbc868eee3cc5f473d7bebdd759ce62bb1e7f83",
+   "blob": "blobs/aa/aae9e3b1b140aeba4c84e87d6bbc868eee3cc5f473d7bebdd759ce62bb1e7f83.gz",
+   "blobSize": 1601
   },
   {
    "path": "content/au_altenkirchen/timetables/sonntag.json",
-   "size": 13638,
-   "sha256": "d9cfd54d8826c870d42a7ee6399cf5305bb952ff79d1e17bc5b2f30050f3b993",
-   "blob": "blobs/d9/d9cfd54d8826c870d42a7ee6399cf5305bb952ff79d1e17bc5b2f30050f3b993.gz",
-   "blobSize": 1200
+   "size": 13154,
+   "sha256": "7653a9b88bc97d5a8bb1084e15832f78306d04d73dd196860f076fa1ef0ab752",
+   "blob": "blobs/76/7653a9b88bc97d5a8bb1084e15832f78306d04d73dd196860f076fa1ef0ab752.gz",
+   "blobSize": 1261
   },
   {
    "path": "content/au_siegen/IMPORT_NOTES.md",
@@ -178,10 +178,10 @@
   },
   {
    "path": "content/au_siegen/timetable.json",
-   "size": 24575,
-   "sha256": "315e644b21057cef05b5f65d0891afd5f6bb400d7cea955df5df79186f2961c5",
-   "blob": "blobs/31/315e644b21057cef05b5f65d0891afd5f6bb400d7cea955df5df79186f2961c5.gz",
-   "blobSize": 2096
+   "size": 25386,
+   "sha256": "dff43b9da11fc4e0c648c04747a5778c11bcc0bbf520b66d0fdc185ce97755e1",
+   "blob": "blobs/df/dff43b9da11fc4e0c648c04747a5778c11bcc0bbf520b66d0fdc185ce97755e1.gz",
+   "blobSize": 2218
   },
   {
    "path": "content/custom/beispiel_bahnhof/route.json",
@@ -220,24 +220,24 @@
   },
   {
    "path": "content/giessen_butzbach/timetable.json",
-   "size": 19204,
-   "sha256": "cba2047ae8ab5bbb4ec71f8a27e24811bf8001c8c6503641ee87cbf8a63b4c14",
-   "blob": "blobs/cb/cba2047ae8ab5bbb4ec71f8a27e24811bf8001c8c6503641ee87cbf8a63b4c14.gz",
-   "blobSize": 1627
+   "size": 20454,
+   "sha256": "109a13534211286a8a474164f8270262683d9f92e13169087922bcb795882fc3",
+   "blob": "blobs/10/109a13534211286a8a474164f8270262683d9f92e13169087922bcb795882fc3.gz",
+   "blobSize": 1762
   },
   {
    "path": "content/giessen_butzbach/timetables/reiseverkehr.json",
-   "size": 21577,
-   "sha256": "16e672995a271b186b93f0adaffc0e12617df381bef21057ad70e1c9ae8dba4c",
-   "blob": "blobs/16/16e672995a271b186b93f0adaffc0e12617df381bef21057ad70e1c9ae8dba4c.gz",
-   "blobSize": 1560
+   "size": 22859,
+   "sha256": "04d1f832ec2732df865ee7be816be2cd111c4b50f5df3a624d2e93cfe177ca46",
+   "blob": "blobs/04/04d1f832ec2732df865ee7be816be2cd111c4b50f5df3a624d2e93cfe177ca46.gz",
+   "blobSize": 1677
   },
   {
    "path": "content/giessen_butzbach/timetables/sonntag.json",
-   "size": 14123,
-   "sha256": "615469d59d999e84295efe777314095f731892fe9f996c312bf7af41d47c15e5",
-   "blob": "blobs/61/615469d59d999e84295efe777314095f731892fe9f996c312bf7af41d47c15e5.gz",
-   "blobSize": 1234
+   "size": 14892,
+   "sha256": "6736752f1475fe2119f856f572a89160dfe6ff6d8ed1515f9758912d16747238",
+   "blob": "blobs/67/6736752f1475fe2119f856f572a89160dfe6ff6d8ed1515f9758912d16747238.gz",
+   "blobSize": 1298
   },
   {
    "path": "content/hellertal/IMPORT_NOTES.md",
@@ -262,24 +262,24 @@
   },
   {
    "path": "content/hellertal/timetable.json",
-   "size": 9183,
-   "sha256": "a99a6206b31710fbbaeb20efc791ef8062c98f318d72377b74af4ca5c072e1c2",
-   "blob": "blobs/a9/a99a6206b31710fbbaeb20efc791ef8062c98f318d72377b74af4ca5c072e1c2.gz",
-   "blobSize": 1121
+   "size": 9383,
+   "sha256": "c4032ea1dbcd4fd828e11fadc8a7b8cf03d284d2dd5bc8dcd61aff40465008c2",
+   "blob": "blobs/c4/c4032ea1dbcd4fd828e11fadc8a7b8cf03d284d2dd5bc8dcd61aff40465008c2.gz",
+   "blobSize": 1143
   },
   {
    "path": "content/hellertal/timetables/reiseverkehr.json",
-   "size": 13290,
-   "sha256": "4517f31449541bc6ba4efe8b36c5f626e7ce3b1ab25dd4ace62a69e7c273f75b",
-   "blob": "blobs/45/4517f31449541bc6ba4efe8b36c5f626e7ce3b1ab25dd4ace62a69e7c273f75b.gz",
-   "blobSize": 1148
+   "size": 13490,
+   "sha256": "4126d1d1895e37f1f6282d5df1575882f362f741b00817a864d69d3199fd2cbf",
+   "blob": "blobs/41/4126d1d1895e37f1f6282d5df1575882f362f741b00817a864d69d3199fd2cbf.gz",
+   "blobSize": 1180
   },
   {
    "path": "content/hellertal/timetables/sonntag.json",
-   "size": 6788,
-   "sha256": "dff25170a2b526cac113e2d677e8a7473c5843712e598d3dc1e85c2f3c0792df",
-   "blob": "blobs/df/dff25170a2b526cac113e2d677e8a7473c5843712e598d3dc1e85c2f3c0792df.gz",
-   "blobSize": 770
+   "size": 6890,
+   "sha256": "f90160bebfb9ab3d45d3d1d2f37e70085a35aa198c215676ebcecb220c60acb6",
+   "blob": "blobs/f9/f90160bebfb9ab3d45d3d1d2f37e70085a35aa198c215676ebcecb220c60acb6.gz",
+   "blobSize": 792
   },
   {
    "path": "content/limburg/IMPORT_NOTES.md",
@@ -304,24 +304,24 @@
   },
   {
    "path": "content/limburg/timetable.json",
-   "size": 8330,
-   "sha256": "ebc0c45df051b68f548b28c8035344d4f44235783a453d8ba2277d7436f65762",
-   "blob": "blobs/eb/ebc0c45df051b68f548b28c8035344d4f44235783a453d8ba2277d7436f65762.gz",
-   "blobSize": 991
+   "size": 8679,
+   "sha256": "d67116d51b29f3465b0324a74ad00ed506cba91f667c7a9029a45d162b3ddb85",
+   "blob": "blobs/d6/d67116d51b29f3465b0324a74ad00ed506cba91f667c7a9029a45d162b3ddb85.gz",
+   "blobSize": 1034
   },
   {
    "path": "content/limburg/timetables/reiseverkehr.json",
-   "size": 10834,
-   "sha256": "c4476a0fb79b6b45fe4530bc03360e6629c724a9c9c46d5fe1a60b3ac95724e6",
-   "blob": "blobs/c4/c4476a0fb79b6b45fe4530bc03360e6629c724a9c9c46d5fe1a60b3ac95724e6.gz",
-   "blobSize": 996
+   "size": 11183,
+   "sha256": "e7c1033b2095ca09261bd936aeb30358a8258edc0d44b68cf22b5a7efed39958",
+   "blob": "blobs/e7/e7c1033b2095ca09261bd936aeb30358a8258edc0d44b68cf22b5a7efed39958.gz",
+   "blobSize": 1050
   },
   {
    "path": "content/limburg/timetables/sonntag.json",
-   "size": 7168,
-   "sha256": "2068da0f6467bf8646324b07f610e11ba508cc6e546e569a6240ae4085e31ba8",
-   "blob": "blobs/20/2068da0f6467bf8646324b07f610e11ba508cc6e546e569a6240ae4085e31ba8.gz",
-   "blobSize": 848
+   "size": 7347,
+   "sha256": "299480961647afa2d60c4b6de6982443ccd6e9b7992c2ccfa5779e1c1bb3e394",
+   "blob": "blobs/29/299480961647afa2d60c4b6de6982443ccd6e9b7992c2ccfa5779e1c1bb3e394.gz",
+   "blobSize": 889
   },
   {
    "path": "content/muenchen/HIDDEN",
@@ -374,24 +374,24 @@
   },
   {
    "path": "content/oberwesterwald/timetable.json",
-   "size": 7178,
-   "sha256": "b936f1104b5603dc3fca899a9d49d641ed45521e9eac4c962806f5dd4bfbaad2",
-   "blob": "blobs/b9/b936f1104b5603dc3fca899a9d49d641ed45521e9eac4c962806f5dd4bfbaad2.gz",
-   "blobSize": 936
+   "size": 7349,
+   "sha256": "a91169cfa998f078dbec203fc3addb808d24fbd137cf2fdc80a1d9f52cb10d48",
+   "blob": "blobs/a9/a91169cfa998f078dbec203fc3addb808d24fbd137cf2fdc80a1d9f52cb10d48.gz",
+   "blobSize": 969
   },
   {
    "path": "content/oberwesterwald/timetables/reiseverkehr.json",
-   "size": 10136,
-   "sha256": "fb0d4c32a12e746018540d7b4edb816f68ca642a166dac3132f96233cb31dc86",
-   "blob": "blobs/fb/fb0d4c32a12e746018540d7b4edb816f68ca642a166dac3132f96233cb31dc86.gz",
-   "blobSize": 957
+   "size": 10307,
+   "sha256": "7175eaa2e05f0296c0ee212e0ca0ec33bf68ea1d56606c76933c4d86a4bfc37b",
+   "blob": "blobs/71/7175eaa2e05f0296c0ee212e0ca0ec33bf68ea1d56606c76933c4d86a4bfc37b.gz",
+   "blobSize": 993
   },
   {
    "path": "content/oberwesterwald/timetables/sonntag.json",
-   "size": 5206,
-   "sha256": "abd679b586250fd27340bab71dbeee1bc2b90e14f477703a10760d4498e28d79",
-   "blob": "blobs/ab/abd679b586250fd27340bab71dbeee1bc2b90e14f477703a10760d4498e28d79.gz",
-   "blobSize": 682
+   "size": 5290,
+   "sha256": "595c68cd988f7cee212d172ae277561dec9e6c1f29fdbf75fb022291206cbd81",
+   "blob": "blobs/59/595c68cd988f7cee212d172ae277561dec9e6c1f29fdbf75fb022291206cbd81.gz",
+   "blobSize": 700
   },
   {
    "path": "content/siegen_giessen/IMPORT_NOTES.md",
@@ -416,24 +416,24 @@
   },
   {
    "path": "content/siegen_giessen/timetable.json",
-   "size": 27433,
-   "sha256": "af212fdb737aac4f4cb83211a9a997f3127ef2c33cff5501bc44aff84d014f0f",
-   "blob": "blobs/af/af212fdb737aac4f4cb83211a9a997f3127ef2c33cff5501bc44aff84d014f0f.gz",
-   "blobSize": 2356
+   "size": 28110,
+   "sha256": "3eabc2f1d3ca9f6ff4b54cbc62770c5cbad4fc844299bb80a13734eadede8856",
+   "blob": "blobs/3e/3eabc2f1d3ca9f6ff4b54cbc62770c5cbad4fc844299bb80a13734eadede8856.gz",
+   "blobSize": 2443
   },
   {
    "path": "content/siegen_giessen/timetables/reiseverkehr.json",
-   "size": 33446,
-   "sha256": "ee2dc235afbeccd52a0499726e36b89ced6ee2206274889ee33f64d8b4ccf6fb",
-   "blob": "blobs/ee/ee2dc235afbeccd52a0499726e36b89ced6ee2206274889ee33f64d8b4ccf6fb.gz",
-   "blobSize": 2351
+   "size": 34136,
+   "sha256": "7eaf85229dc1cac5c3115579e9d91486cc3c6c865a96be551acf6e3828510d05",
+   "blob": "blobs/7e/7eaf85229dc1cac5c3115579e9d91486cc3c6c865a96be551acf6e3828510d05.gz",
+   "blobSize": 2399
   },
   {
    "path": "content/siegen_giessen/timetables/sonntag.json",
-   "size": 20239,
-   "sha256": "cf38cb694c111be8f2b17adf240e6b3c30e13ce5398284f17939e039212d5e07",
-   "blob": "blobs/cf/cf38cb694c111be8f2b17adf240e6b3c30e13ce5398284f17939e039212d5e07.gz",
-   "blobSize": 1671
+   "size": 20636,
+   "sha256": "8d3eff7b872277f94af3019d48c7c108b466dd6e4b0a9bdbf3c108344ab817b3",
+   "blob": "blobs/8d/8d3eff7b872277f94af3019d48c7c108b466dd6e4b0a9bdbf3c108344ab817b3.gz",
+   "blobSize": 1705
   },
   {
    "path": "content/talbahn/generate_talbahn.py",
@@ -549,23 +549,23 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 14153216,
-   "sha256": "799912c1c636c918921bca4461fb7c45f533fc223f36e3bc72638422eab8bce8",
-   "blob": "blobs/79/799912c1c636c918921bca4461fb7c45f533fc223f36e3bc72638422eab8bce8.gz",
-   "blobSize": 6450766
+   "size": 14177280,
+   "sha256": "49137abc653dd749e0a359a63c114d7ee4e52d0618369abb31ccffd98c55097a",
+   "blob": "blobs/49/49137abc653dd749e0a359a63c114d7ee4e52d0618369abb31ccffd98c55097a.gz",
+   "blobSize": 6458855
   },
   {
    "path": "stw_server.exe",
-   "size": 5698048,
-   "sha256": "74082836b3b7b2fc3cf08612ad4466e15d6f01af375bef489654ee64624ca736",
-   "blob": "blobs/74/74082836b3b7b2fc3cf08612ad4466e15d6f01af375bef489654ee64624ca736.gz",
-   "blobSize": 2500258
+   "size": 5708288,
+   "sha256": "85a553bb2de59fcb1506043f9f7ff254a317e726a975791618500811b4d834aa",
+   "blob": "blobs/85/85a553bb2de59fcb1506043f9f7ff254a317e726a975791618500811b4d834aa.gz",
+   "blobSize": 2504182
   },
   {
    "path": "stw_updater.exe",
    "size": 1650688,
-   "sha256": "9ee819535bd25a0add0790282d2395baf1592014e20c29b58cb13c1b6cced58d",
-   "blob": "blobs/9e/9ee819535bd25a0add0790282d2395baf1592014e20c29b58cb13c1b6cced58d.gz",
+   "sha256": "685e6ebfd2533f86ce31028769dcc5dc2894786382b71592b3ab57a98b0d6de1",
+   "blob": "blobs/68/685e6ebfd2533f86ce31028769dcc5dc2894786382b71592b3ab57a98b0d6de1.gz",
    "blobSize": 645855
   },
   {
@@ -578,9 +578,9 @@
   {
    "path": "version.json",
    "size": 174,
-   "sha256": "73c3a9c2e2284ff80f6453202c903e8485019e139d5c5ca1a79aabb86addfa1f",
-   "blob": "blobs/73/73c3a9c2e2284ff80f6453202c903e8485019e139d5c5ca1a79aabb86addfa1f.gz",
-   "blobSize": 151
+   "sha256": "cf1d9be6017ae79467ace6e67258b7eb82cdf1ef3891cc73dd7247ea14538f36",
+   "blob": "blobs/cf/cf1d9be6017ae79467ace6e67258b7eb82cdf1ef3891cc73dd7247ea14538f36.gz",
+   "blobSize": 150
   }
  ]
 }
