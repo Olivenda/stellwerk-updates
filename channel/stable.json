@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b38-2d8cba3",
- "build": 38,
+ "version": "b39-3648fb6",
+ "build": 39,
  "date": "2026-11-30",
- "commit": "2d8cba3",
- "changelog": "Multiplayer: Züge fahren bei Clients flüssig statt ruckelnd (Vorausberechnung zwischen den Netz-Updates). 3D: echte Kantenglättung (MSAA) im Stellwerksraum und in der 3D-Welt – nicht mehr pixelig, Tischbeschriftung schärfer.",
- "manifest": "manifests/b38-2d8cba3-windows-x64.json",
+ "commit": "3648fb6",
+ "changelog": "Mehrspieler-Lag behoben: nur noch Änderungen statt ganzer Zustand, Server staut nichts mehr bei langsamer Leitung (immer der neueste Stand); sofortige Rückmeldung nach Bedienhandlung; Bildrate folgt dem Bildschirm (120 Hz), neue Einstellung Bildrate",
+ "manifest": "manifests/b39-3648fb6-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b38-2d8cba3",
-   "build": 38,
-   "manifest": "manifests/b38-2d8cba3-windows-x64.json",
-   "sha256": "90eb6c04ee2a690dd91694525eac6619af1f5f86fe33ea323eea6e67cc862bc2",
-   "size": 104989274
+   "version": "b39-3648fb6",
+   "build": 39,
+   "manifest": "manifests/b39-3648fb6-windows-x64.json",
+   "sha256": "8850d554dd287e138c7a73526f6e228269e4369c79af2dbe160592bbc553756c",
+   "size": 105005658
   }
  },
  "history": [
+  {
+   "build": 39,
+   "version": "b39-3648fb6",
+   "date": "2026-11-30",
+   "changelog": "Mehrspieler-Lag behoben: nur noch Änderungen statt ganzer Zustand, Server staut nichts mehr bei langsamer Leitung (immer der neueste Stand); sofortige Rückmeldung nach Bedienhandlung; Bildrate folgt dem Bildschirm (120 Hz), neue Einstellung Bildrate"
+  },
   {
    "build": 38,
    "version": "b38-2d8cba3",
@@ -131,12 +137,6 @@
    "version": "b20-8d66b5f",
    "date": "2026-11-30",
    "changelog": "Fehlerbehebungen und Verbesserungen"
-  },
-  {
-   "build": 19,
-   "version": "b19-8d66b5f",
-   "date": "2026-11-29",
-   "changelog": "Weltkarte lädt schneller (Simulation ca. 22 % weniger Rechenaufwand) und zeigt Fortschrittsbalken mit Restzeit"
   }
  ]
 }
