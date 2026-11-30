@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b33-17d3be3",
- "build": 33,
+ "version": "b38-2d8cba3",
+ "build": 38,
  "date": "2026-11-30",
- "commit": "17d3be3",
+ "commit": "2d8cba3",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -178,10 +178,10 @@
   },
   {
    "path": "content/au_siegen/route.json",
-   "size": 432561,
-   "sha256": "e93ca8ad2848b951a436d9fc29f1090830851518b9f41b35900c342a2d03ae85",
-   "blob": "blobs/e9/e93ca8ad2848b951a436d9fc29f1090830851518b9f41b35900c342a2d03ae85.gz",
-   "blobSize": 81194
+   "size": 432436,
+   "sha256": "978f8dd73099ddf9d168087053ac3d6c6d8ca20f8cbc59e0283293bce0fce625",
+   "blob": "blobs/97/978f8dd73099ddf9d168087053ac3d6c6d8ca20f8cbc59e0283293bce0fce625.gz",
+   "blobSize": 81185
   },
   {
    "path": "content/au_siegen/timetable.json",
@@ -234,10 +234,10 @@
   },
   {
    "path": "content/giessen_butzbach/route.json",
-   "size": 383780,
-   "sha256": "d32fbf1762037c07842f9d56aae5e3b112d979b7e2bd58df086c1b6713046dd3",
-   "blob": "blobs/d3/d32fbf1762037c07842f9d56aae5e3b112d979b7e2bd58df086c1b6713046dd3.gz",
-   "blobSize": 67120
+   "size": 382634,
+   "sha256": "1fef6cd6e0999c440c5e0e1932d1f28e1b9ef02f62d8018cdb6a7772cf54a055",
+   "blob": "blobs/1f/1fef6cd6e0999c440c5e0e1932d1f28e1b9ef02f62d8018cdb6a7772cf54a055.gz",
+   "blobSize": 66980
   },
   {
    "path": "content/giessen_butzbach/timetable.json",
@@ -263,9 +263,9 @@
   {
    "path": "content/hellertal/IMPORT_NOTES.md",
    "size": 16703,
-   "sha256": "4dd3083a3478eb1a2e491c8a9384ce99503a232104203fedafd68fb373ed0773",
-   "blob": "blobs/4d/4dd3083a3478eb1a2e491c8a9384ce99503a232104203fedafd68fb373ed0773.gz",
-   "blobSize": 3639
+   "sha256": "1ee44d12e244de788c373ebe66bba3f2910da43334539a7c069d6e217c5984e5",
+   "blob": "blobs/1e/1ee44d12e244de788c373ebe66bba3f2910da43334539a7c069d6e217c5984e5.gz",
+   "blobSize": 3637
   },
   {
    "path": "content/hellertal/baustellen.json",
@@ -276,10 +276,10 @@
   },
   {
    "path": "content/hellertal/route.json",
-   "size": 89937,
-   "sha256": "f75aa7570e3bb458afcd0531b1942077225675f0e099389b66d8c98123e1fa1a",
-   "blob": "blobs/f7/f75aa7570e3bb458afcd0531b1942077225675f0e099389b66d8c98123e1fa1a.gz",
-   "blobSize": 19459
+   "size": 89439,
+   "sha256": "93a31c173ff888e2e8f65ec4dd547b4f87d991cb47e3d30419fff93b32d5300f",
+   "blob": "blobs/93/93a31c173ff888e2e8f65ec4dd547b4f87d991cb47e3d30419fff93b32d5300f.gz",
+   "blobSize": 19406
   },
   {
    "path": "content/hellertal/timetable.json",
@@ -430,10 +430,10 @@
   },
   {
    "path": "content/siegen_giessen/route.json",
-   "size": 371258,
-   "sha256": "3f2c93c9e6bb69ce9ad470ce5b7a340b02b0552b0bf1ee206cca980c1c541fa5",
-   "blob": "blobs/3f/3f2c93c9e6bb69ce9ad470ce5b7a340b02b0552b0bf1ee206cca980c1c541fa5.gz",
-   "blobSize": 67395
+   "size": 369299,
+   "sha256": "73b9b8ba9363e0272754d5a80169d45ade0000076ea3be304274485585cfc382",
+   "blob": "blobs/73/73b9b8ba9363e0272754d5a80169d45ade0000076ea3be304274485585cfc382.gz",
+   "blobSize": 67089
   },
   {
    "path": "content/siegen_giessen/timetable.json",
@@ -570,23 +570,23 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 14618624,
-   "sha256": "0ec69e638a894d630b4d189e1f780d71202efa74d49b9b2b55346dd53af95168",
-   "blob": "blobs/0e/0ec69e638a894d630b4d189e1f780d71202efa74d49b9b2b55346dd53af95168.gz",
-   "blobSize": 6675070
+   "size": 14729216,
+   "sha256": "0b7dabe6366092352675ae48ecb980185bb322750b29a8e7a423bfe3f953c147",
+   "blob": "blobs/0b/0b7dabe6366092352675ae48ecb980185bb322750b29a8e7a423bfe3f953c147.gz",
+   "blobSize": 6726466
   },
   {
    "path": "stw_server.exe",
-   "size": 5779456,
-   "sha256": "311012c3b34c9318b1b94cd22f748b86d4e96ede957644831666311625fbbfd6",
-   "blob": "blobs/31/311012c3b34c9318b1b94cd22f748b86d4e96ede957644831666311625fbbfd6.gz",
-   "blobSize": 2541037
+   "size": 5811712,
+   "sha256": "7b5fe0989e036dd8b05e482474c896b344caccfff3b364f2958418974e6d345c",
+   "blob": "blobs/7b/7b5fe0989e036dd8b05e482474c896b344caccfff3b364f2958418974e6d345c.gz",
+   "blobSize": 2552075
   },
   {
    "path": "stw_updater.exe",
    "size": 1650688,
-   "sha256": "b4c9a390923531cc0217b9c6860b0a3a90f302d97b991ebf85bbb1b316d2bcb0",
-   "blob": "blobs/b4/b4c9a390923531cc0217b9c6860b0a3a90f302d97b991ebf85bbb1b316d2bcb0.gz",
+   "sha256": "f7adfe1927e06b482110eb003020656257b3570544a005e786f25d775b2509ef",
+   "blob": "blobs/f7/f7adfe1927e06b482110eb003020656257b3570544a005e786f25d775b2509ef.gz",
    "blobSize": 645856
   },
   {
@@ -599,8 +599,8 @@
   {
    "path": "version.json",
    "size": 174,
-   "sha256": "b8ae17420c3f1797ac81c9ef5fd1fc2cc3fd3323a137a94e78eb567a1fb7433e",
-   "blob": "blobs/b8/b8ae17420c3f1797ac81c9ef5fd1fc2cc3fd3323a137a94e78eb567a1fb7433e.gz",
+   "sha256": "992079761164f5bce1df3844618ea37e969f1831d8167d8fbcd479ce0af2a561",
+   "blob": "blobs/99/992079761164f5bce1df3844618ea37e969f1831d8167d8fbcd479ce0af2a561.gz",
    "blobSize": 150
   }
  ]

@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b37-0aa28a3",
- "build": 37,
+ "version": "b38-2d8cba3",
+ "build": 38,
  "date": "2026-11-30",
- "commit": "0aa28a3",
- "changelog": "Multiplayer: deutlich weniger Lag – Zustandsmeldungen nur noch als Änderungen (~10x weniger Daten), Stellwerksaktionen erscheinen sofort bei allen Spielern",
- "manifest": "manifests/b37-0aa28a3-windows-x64.json",
+ "commit": "2d8cba3",
+ "changelog": "Multiplayer: Züge fahren bei Clients flüssig statt ruckelnd (Vorausberechnung zwischen den Netz-Updates). 3D: echte Kantenglättung (MSAA) im Stellwerksraum und in der 3D-Welt – nicht mehr pixelig, Tischbeschriftung schärfer.",
+ "manifest": "manifests/b38-2d8cba3-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b37-0aa28a3",
-   "build": 37,
-   "manifest": "manifests/b37-0aa28a3-windows-x64.json",
-   "sha256": "1943cd53888eeca74fef3a662ef2f253897b7dd5f377feab3bafdb469f2dcf9d",
-   "size": 104978010
+   "version": "b38-2d8cba3",
+   "build": 38,
+   "manifest": "manifests/b38-2d8cba3-windows-x64.json",
+   "sha256": "90eb6c04ee2a690dd91694525eac6619af1f5f86fe33ea323eea6e67cc862bc2",
+   "size": 104989274
   }
  },
  "history": [
+  {
+   "build": 38,
+   "version": "b38-2d8cba3",
+   "date": "2026-11-30",
+   "changelog": "Multiplayer: Züge fahren bei Clients flüssig statt ruckelnd (Vorausberechnung zwischen den Netz-Updates). 3D: echte Kantenglättung (MSAA) im Stellwerksraum und in der 3D-Welt – nicht mehr pixelig, Tischbeschriftung schärfer."
+  },
   {
    "build": 37,
    "version": "b37-0aa28a3",
@@ -131,12 +137,6 @@
    "version": "b19-8d66b5f",
    "date": "2026-11-29",
    "changelog": "Weltkarte lädt schneller (Simulation ca. 22 % weniger Rechenaufwand) und zeigt Fortschrittsbalken mit Restzeit"
-  },
-  {
-   "build": 18,
-   "version": "b18-dea8754",
-   "date": "2026-11-29",
-   "changelog": "3D-Stelltisch: Signal-Symbole überlappen nicht mehr (Vorsignale neben Hauptsignalen, Schilder und Gleis-Tafeln frei)"
   }
  ]
 }
