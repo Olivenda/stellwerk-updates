@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b22-ae76f36",
- "build": 22,
+ "version": "b23-25bfb04",
+ "build": 23,
  "date": "2026-11-30",
- "commit": "ae76f36",
- "changelog": "Weltkarte startet viel schneller (Vorlauf vereinfacht, letzte 10 min im Detail); sichere Zugplatzierung beim Übergang in den Detailbetrieb",
- "manifest": "manifests/b22-ae76f36-windows-x64.json",
+ "commit": "25bfb04",
+ "changelog": "Längere Zugläufe: RB 90 Siegen–Au–Altenkirchen–Westerburg–Limburg durchgehend (bis 39 Halte, Kopf machen in Altenkirchen), RB 40 Dillenburg–Gießen–Friedberg, echte Start- und Zielorte für alle Züge",
+ "manifest": "manifests/b23-25bfb04-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b22-ae76f36",
-   "build": 22,
-   "manifest": "manifests/b22-ae76f36-windows-x64.json",
-   "sha256": "34cf10e329f4ca066ee6bc9d1c515b62cf47fc54955ebdaeac93992e52bd35af",
-   "size": 104222141
+   "version": "b23-25bfb04",
+   "build": 23,
+   "manifest": "manifests/b23-25bfb04-windows-x64.json",
+   "sha256": "7e78855a462dbf04d90b1093bd2aee1e1cd049cef45483faeae55e57f81abfea",
+   "size": 104231065
   }
  },
  "history": [
+  {
+   "build": 23,
+   "version": "b23-25bfb04",
+   "date": "2026-11-30",
+   "changelog": "Längere Zugläufe: RB 90 Siegen–Au–Altenkirchen–Westerburg–Limburg durchgehend (bis 39 Halte, Kopf machen in Altenkirchen), RB 40 Dillenburg–Gießen–Friedberg, echte Start- und Zielorte für alle Züge"
+  },
   {
    "build": 22,
    "version": "b22-ae76f36",
@@ -131,12 +137,6 @@
    "version": "b4-f9f7b67",
    "date": "2026-11-29",
    "changelog": "Stellwerk bauen: Weichen rasten zuverlässig ein (bei jedem Zoom, alle Richtungen, Snap-Anzeige), Punkte lassen sich auf Gleise/Knoten ziehen; Mittelbahnsteig kleiner im Editor und geht nicht mehr verloren"
-  },
-  {
-   "build": 3,
-   "version": "b3-5a6b9c6",
-   "date": "2026-11-29",
-   "changelog": "Eingleisige Strecken zwischen Regionen (z. B. Altenkirchen–Ingelbach): Erlaubnistasten Anfordern/EaT/Ablehnen/Zurück im 2D, 3D und ESTW; Züge über Regionsgrenzen werden automatisch angenommen (kein Hängenbleiben mehr)"
   }
  ]
 }
