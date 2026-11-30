@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b19-8d66b5f",
- "build": 19,
- "date": "2026-11-29",
+ "version": "b20-8d66b5f",
+ "build": 20,
+ "date": "2026-11-30",
  "commit": "8d66b5f",
- "changelog": "Weltkarte lädt schneller (Simulation ca. 22 % weniger Rechenaufwand) und zeigt Fortschrittsbalken mit Restzeit",
- "manifest": "manifests/b19-8d66b5f-windows-x64.json",
+ "changelog": "Fehlerbehebungen und Verbesserungen",
+ "manifest": "manifests/b20-8d66b5f-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b19-8d66b5f",
-   "build": 19,
-   "manifest": "manifests/b19-8d66b5f-windows-x64.json",
-   "sha256": "16b8f3a5bb1bd8e38cf55abdf91eaced356c25da8b96fc82c01f27985e708269",
+   "version": "b20-8d66b5f",
+   "build": 20,
+   "manifest": "manifests/b20-8d66b5f-windows-x64.json",
+   "sha256": "0112b5c2e53c3529d2c31b70c88209a7f2022f933bad279a721960082586d614",
    "size": 104208317
   }
  },
  "history": [
+  {
+   "build": 20,
+   "version": "b20-8d66b5f",
+   "date": "2026-11-30",
+   "changelog": "Fehlerbehebungen und Verbesserungen"
+  },
   {
    "build": 19,
    "version": "b19-8d66b5f",
