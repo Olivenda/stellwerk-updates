@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b28-c1fd77d",
- "build": 28,
+ "version": "b29-235bd30",
+ "build": 29,
  "date": "2026-11-30",
- "commit": "c1fd77d",
- "changelog": "3D-Stellwerk: neue Beleuchtung und Materialien (Sonne durch die Fenster, Deckenleuchten, Glanz, Schatten, leuchtende Tischlampen), Qualitätsstufen Niedrig/Mittel/Hoch/Ultra; Software-Grafik nutzt automatisch Niedrig",
- "manifest": "manifests/b28-c1fd77d-windows-x64.json",
+ "commit": "235bd30",
+ "changelog": "Relais-Stelltisch 2D: Weichen ohne Lücken, kleinere Signale, runde Signaltasten mit schwarzem Rand mittig am Signal, feinere Gleisausleuchtung (neue Option: nur unter dem Zug)",
+ "manifest": "manifests/b29-235bd30-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b28-c1fd77d",
-   "build": 28,
-   "manifest": "manifests/b28-c1fd77d-windows-x64.json",
-   "sha256": "4c4ae6c17c2a126017feb36184b9319ce5f877e4d959f161e9478e75fea5040e",
-   "size": 104649450
+   "version": "b29-235bd30",
+   "build": 29,
+   "manifest": "manifests/b29-235bd30-windows-x64.json",
+   "sha256": "eb30f8013f4670edebbc5459950966750f5df442b249ee2d147f5f99f28df880",
+   "size": 104658154
   }
  },
  "history": [
+  {
+   "build": 29,
+   "version": "b29-235bd30",
+   "date": "2026-11-30",
+   "changelog": "Relais-Stelltisch 2D: Weichen ohne Lücken, kleinere Signale, runde Signaltasten mit schwarzem Rand mittig am Signal, feinere Gleisausleuchtung (neue Option: nur unter dem Zug)"
+  },
   {
    "build": 28,
    "version": "b28-c1fd77d",
@@ -131,12 +137,6 @@
    "version": "b10-2ba53df",
    "date": "2026-11-29",
    "changelog": "Stellwerk bauen: Menü Vs-Bezug bei Hp+Vs-Signalen und Vorsignalen (automatisch oder bestimmtes Hauptsignal, Auswahl auch im Gleisbild, Pfeile zeigen den Bezug)"
-  },
-  {
-   "build": 9,
-   "version": "b9-483a690",
-   "date": "2026-11-29",
-   "changelog": "2D-Stelltisch in Reihen: sauberer gemeinsamer Hintergrund, Felder nicht mehr zerschnitten, Schilder bleiben in ihrer Reihe, Übersicht pro Reihe; 3D-Signale und Schilder auf echte DB-Maße verkleinert"
   }
  ]
 }
