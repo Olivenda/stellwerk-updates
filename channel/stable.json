@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b27-17ddfb0",
- "build": 27,
+ "version": "b28-c1fd77d",
+ "build": 28,
  "date": "2026-11-30",
- "commit": "17ddfb0",
- "changelog": "Zugnummern nur noch in den Zugnummernfeldern (Fortschaltung von Feld zu Feld) in 2D, 3D-Stelltisch und ESTW; Einstellung Grafik → Anzeige für die alte Anzeige am Zug",
- "manifest": "manifests/b27-17ddfb0-windows-x64.json",
+ "commit": "c1fd77d",
+ "changelog": "3D-Stellwerk: neue Beleuchtung und Materialien (Sonne durch die Fenster, Deckenleuchten, Glanz, Schatten, leuchtende Tischlampen), Qualitätsstufen Niedrig/Mittel/Hoch/Ultra; Software-Grafik nutzt automatisch Niedrig",
+ "manifest": "manifests/b28-c1fd77d-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b27-17ddfb0",
-   "build": 27,
-   "manifest": "manifests/b27-17ddfb0-windows-x64.json",
-   "sha256": "66d059ec2a2ea8ceda90615530ed91d3de62a1e72519fd9e489f73d0d33372b9",
-   "size": 104601834
+   "version": "b28-c1fd77d",
+   "build": 28,
+   "manifest": "manifests/b28-c1fd77d-windows-x64.json",
+   "sha256": "4c4ae6c17c2a126017feb36184b9319ce5f877e4d959f161e9478e75fea5040e",
+   "size": 104649450
   }
  },
  "history": [
+  {
+   "build": 28,
+   "version": "b28-c1fd77d",
+   "date": "2026-11-30",
+   "changelog": "3D-Stellwerk: neue Beleuchtung und Materialien (Sonne durch die Fenster, Deckenleuchten, Glanz, Schatten, leuchtende Tischlampen), Qualitätsstufen Niedrig/Mittel/Hoch/Ultra; Software-Grafik nutzt automatisch Niedrig"
+  },
   {
    "build": 27,
    "version": "b27-17ddfb0",
@@ -131,12 +137,6 @@
    "version": "b9-483a690",
    "date": "2026-11-29",
    "changelog": "2D-Stelltisch in Reihen: sauberer gemeinsamer Hintergrund, Felder nicht mehr zerschnitten, Schilder bleiben in ihrer Reihe, Übersicht pro Reihe; 3D-Signale und Schilder auf echte DB-Maße verkleinert"
-  },
-  {
-   "build": 8,
-   "version": "b8-cf5ee98",
-   "date": "2026-11-29",
-   "changelog": "Neue Sounds: Zwangsbremsung Zugbeeinflussung (PZB/LZB) im Führerstand, Störungston im Stellwerk, Zugvorbereitungsmeldung (neu: Züge melden sich 3 min vor Abfahrt im Zugmeldebuch); Einstellung Audio > Meldetöne Stellwerk"
   }
  ]
 }
