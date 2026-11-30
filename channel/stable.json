@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b31-6475004",
- "build": 31,
+ "version": "b32-fa2b158",
+ "build": 32,
  "date": "2026-11-30",
- "commit": "6475004",
- "changelog": "Stellwerksgeräusche: Relaisgeklapper beim Einstellen und Auflösen, Signalrelais bei Fahrt/Haltfall, Weichenmotor, Zählwerk; leise ESTW-Bedientöne; Einstellungen Audio: Stellwerksgeräusche-Lautstärke, Relaisgeräusche / ESTW-Bedientöne an/aus",
- "manifest": "manifests/b31-6475004-windows-x64.json",
+ "commit": "fa2b158",
+ "changelog": "Rangiersignale: Ls/Sh-Bauform und Sh 1 am Hauptsignal im Stellwerk-Bau, Rangierstraßen-Prüfungen, Sh 1 in 3D an H/V und Ks, Rangierfahrt-Anzeige im Führerstand; Signale rasten im Stellwerk-Bau ein (Grenzzeichen, Prellbock, Bahnsteigende, Isolierstoß), verschiebbar, R dreht, Alt/Shift frei",
+ "manifest": "manifests/b32-fa2b158-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b31-6475004",
-   "build": 31,
-   "manifest": "manifests/b31-6475004-windows-x64.json",
-   "sha256": "ebab16c9b183781c46c45e09c0d61c5d1dcd5a4ed13ccd57360ded15b9c4ac61",
-   "size": 104779498
+   "version": "b32-fa2b158",
+   "build": 32,
+   "manifest": "manifests/b32-fa2b158-windows-x64.json",
+   "sha256": "d56efd5d5babfd5281701823b7d5c78e31809b36752f0ea4d7075afedb81edbd",
+   "size": 104793834
   }
  },
  "history": [
+  {
+   "build": 32,
+   "version": "b32-fa2b158",
+   "date": "2026-11-30",
+   "changelog": "Rangiersignale: Ls/Sh-Bauform und Sh 1 am Hauptsignal im Stellwerk-Bau, Rangierstraßen-Prüfungen, Sh 1 in 3D an H/V und Ks, Rangierfahrt-Anzeige im Führerstand; Signale rasten im Stellwerk-Bau ein (Grenzzeichen, Prellbock, Bahnsteigende, Isolierstoß), verschiebbar, R dreht, Alt/Shift frei"
+  },
   {
    "build": 31,
    "version": "b31-6475004",
@@ -131,12 +137,6 @@
    "version": "b13-1828530",
    "date": "2026-11-29",
    "changelog": "Zugmodelle: keine Löcher mehr zwischen IC-/Dosto-Wagen und bei Triebwagen-Übergängen (RB, VT, LINT, S-Bahn), geschlossene Kohleladung, Container nicht mehr ineinander, größere Schlusslichter"
-  },
-  {
-   "build": 12,
-   "version": "b12-5a7da1c",
-   "date": "2026-11-29",
-   "changelog": "Stellwerk bauen: eigene Reihen (Zeilenumbruch) für 2D und 3D-Stelltisch – Schnitte setzen, Reihenfolge, Vorschau, Prüfung"
   }
  ]
 }
