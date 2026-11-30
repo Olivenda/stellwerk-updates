@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b32-fa2b158",
- "build": 32,
+ "version": "b33-17d3be3",
+ "build": 33,
  "date": "2026-11-30",
- "commit": "fa2b158",
- "changelog": "Rangiersignale: Ls/Sh-Bauform und Sh 1 am Hauptsignal im Stellwerk-Bau, Rangierstraßen-Prüfungen, Sh 1 in 3D an H/V und Ks, Rangierfahrt-Anzeige im Führerstand; Signale rasten im Stellwerk-Bau ein (Grenzzeichen, Prellbock, Bahnsteigende, Isolierstoß), verschiebbar, R dreht, Alt/Shift frei",
- "manifest": "manifests/b32-fa2b158-windows-x64.json",
+ "commit": "17d3be3",
+ "changelog": "Ks-Signale nach Ril 301: richtige Lampenanordnung, Ks 1 blinkt nur mit Zs 3v (gelbe Ziffer), Kennlicht, Zusatzlicht bei verkürztem Bremsweg, weißer Schirmrand, Mastschild mit Dreieck; Zs 1/Zs 7 nur wo vorhanden; Fahrhilfe/Tooltip zeigen das volle Signalbild; Stellwerk-Bau: Ks-Signaltypen, Optionen verkürzter Bremsweg/Kennlicht, Prüfungen",
+ "manifest": "manifests/b33-17d3be3-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b32-fa2b158",
-   "build": 32,
-   "manifest": "manifests/b32-fa2b158-windows-x64.json",
-   "sha256": "d56efd5d5babfd5281701823b7d5c78e31809b36752f0ea4d7075afedb81edbd",
-   "size": 104793834
+   "version": "b33-17d3be3",
+   "build": 33,
+   "manifest": "manifests/b33-17d3be3-windows-x64.json",
+   "sha256": "4848d31b26f9999ee988409edb38414f0b8bc335ab319cb200eb6906afe4ea39",
+   "size": 104850154
   }
  },
  "history": [
+  {
+   "build": 33,
+   "version": "b33-17d3be3",
+   "date": "2026-11-30",
+   "changelog": "Ks-Signale nach Ril 301: richtige Lampenanordnung, Ks 1 blinkt nur mit Zs 3v (gelbe Ziffer), Kennlicht, Zusatzlicht bei verkürztem Bremsweg, weißer Schirmrand, Mastschild mit Dreieck; Zs 1/Zs 7 nur wo vorhanden; Fahrhilfe/Tooltip zeigen das volle Signalbild; Stellwerk-Bau: Ks-Signaltypen, Optionen verkürzter Bremsweg/Kennlicht, Prüfungen"
+  },
   {
    "build": 32,
    "version": "b32-fa2b158",
@@ -131,12 +137,6 @@
    "version": "b14-c31dca3",
    "date": "2026-11-29",
    "changelog": "Bahnübergänge über mehrere Gleise: im Baumodus über Gleise ziehen oder erweitern, ein BÜ mit gemeinsamer Sicherung (zu, solange auf irgendeinem Gleis ein Zug kommt), 2D/3D/EBuLa"
-  },
-  {
-   "build": 13,
-   "version": "b13-1828530",
-   "date": "2026-11-29",
-   "changelog": "Zugmodelle: keine Löcher mehr zwischen IC-/Dosto-Wagen und bei Triebwagen-Übergängen (RB, VT, LINT, S-Bahn), geschlossene Kohleladung, Container nicht mehr ineinander, größere Schlusslichter"
   }
  ]
 }
