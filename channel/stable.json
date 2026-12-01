@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b44-9931cbe",
- "build": 44,
+ "version": "b45-d4b94df",
+ "build": 45,
  "date": "2026-12-01",
- "commit": "9931cbe",
- "changelog": "Schärfere 3D-Ansichten: Ultra nutzt Überabtastung auch im sicheren GPU-Modus und volle Auflösung im Software-Modus. Die automatische Qualität senkt Ultra nicht mehr ab.",
- "manifest": "manifests/b44-9931cbe-windows-x64.json",
+ "commit": "d4b94df",
+ "changelog": "Updater repariert beschädigte vorbereitete Dateien aus dem geprüften Download-Cache.",
+ "manifest": "manifests/b45-d4b94df-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b44-9931cbe",
-   "build": 44,
-   "manifest": "manifests/b44-9931cbe-windows-x64.json",
-   "sha256": "f7a04ac72fe6f167bdafd87abd352b0465c05b5f8191a6c7259d8cda709b59c5",
-   "size": 105152090
+   "version": "b45-d4b94df",
+   "build": 45,
+   "manifest": "manifests/b45-d4b94df-windows-x64.json",
+   "sha256": "057ae34dc0cdcff4b0b36f47a5ffeb157a200d18a559cda809e8cb788753b961",
+   "size": 105156698
   }
  },
  "history": [
+  {
+   "build": 45,
+   "version": "b45-d4b94df",
+   "date": "2026-12-01",
+   "changelog": "Updater repariert beschädigte vorbereitete Dateien aus dem geprüften Download-Cache."
+  },
   {
    "build": 44,
    "version": "b44-9931cbe",
@@ -131,12 +137,6 @@
    "version": "b26-ac104a0",
    "date": "2026-11-30",
    "changelog": "Mehrspieler: Positionen in Steuerbezirken anfragen, anbieten und zurückgeben (z. B. Niederschelden von Siegen Hbf übernehmen); geteilte Bezirke arbeiten mit echter Zugmeldung zwischen den Spielern"
-  },
-  {
-   "build": 25,
-   "version": "b25-65b772e",
-   "date": "2026-11-30",
-   "changelog": "Echte Züge: alle Personenzüge der Weltregionen nach echtem Fahrplan (DELFI GTFS, CC BY 4.0) mit echten Nummern, Zeiten, Halten, Zielen, Betreibern und Fahrzeugen; Werktag und Sonntag. Güterzüge weiterhin nachgebildet. Bessere Zugkreuzungen auf eingleisigen Strecken"
   }
  ]
 }
