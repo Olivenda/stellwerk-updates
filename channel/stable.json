@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b42-2c39bd9",
- "build": 42,
+ "version": "b43-58983f7",
+ "build": 43,
  "date": "2026-12-01",
- "commit": "2c39bd9",
- "changelog": "3D-Welt und Stellwerksraum entlastet. Der Kompatibilitätsmodus rendert mit halber Auflösung je Achse, Niedrig zeichnet weniger entfernte Details, und die automatische Grafikqualität reagiert schneller auf niedrige FPS.",
- "manifest": "manifests/b42-2c39bd9-windows-x64.json",
+ "commit": "58983f7",
+ "changelog": "Neues digitales Fahrdisplay für BR 423 und ET 425. Der Neustart mit Grafikkarte prüft Hardware-OpenGL im sicheren Fenstermodus und meldet Grafikfehler direkt.",
+ "manifest": "manifests/b43-58983f7-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b42-2c39bd9",
-   "build": 42,
-   "manifest": "manifests/b42-2c39bd9-windows-x64.json",
-   "sha256": "7d7bc54c4c68fc0c7799b59d936af41e2d67fadc57f995e4a16372cabfe0c379",
-   "size": 105138266
+   "version": "b43-58983f7",
+   "build": 43,
+   "manifest": "manifests/b43-58983f7-windows-x64.json",
+   "sha256": "387935cea9850864ac6b1e03f7cb26c3082b2f1a94b41a6b70703e5689f0ee2e",
+   "size": 105151578
   }
  },
  "history": [
+  {
+   "build": 43,
+   "version": "b43-58983f7",
+   "date": "2026-12-01",
+   "changelog": "Neues digitales Fahrdisplay für BR 423 und ET 425. Der Neustart mit Grafikkarte prüft Hardware-OpenGL im sicheren Fenstermodus und meldet Grafikfehler direkt."
+  },
   {
    "build": 42,
    "version": "b42-2c39bd9",
@@ -131,12 +137,6 @@
    "version": "b24-451ffd0",
    "date": "2026-11-30",
    "changelog": "Zs 3 / Zs 3v Geschwindigkeitsanzeiger (Ziffer an Signal, Stelltisch, ESTW; Kennziffer 4 schaltbar; Züge halten sich daran). Relais-Störmelder: Schnarre wiederholt alle 2,4 s bis zur Quittierung"
-  },
-  {
-   "build": 23,
-   "version": "b23-25bfb04",
-   "date": "2026-11-30",
-   "changelog": "Längere Zugläufe: RB 90 Siegen–Au–Altenkirchen–Westerburg–Limburg durchgehend (bis 39 Halte, Kopf machen in Altenkirchen), RB 40 Dillenburg–Gießen–Friedberg, echte Start- und Zielorte für alle Züge"
   }
  ]
 }
