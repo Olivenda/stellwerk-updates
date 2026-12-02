@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b50-0cd12f7",
- "build": 50,
+ "version": "b55-9059c23",
+ "build": 55,
  "date": "2026-12-02",
- "commit": "0cd12f7",
+ "commit": "9059c23",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -70,6 +70,13 @@
    "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697",
    "blob": "blobs/a7/a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697.gz",
    "blobSize": 1954
+  },
+  {
+   "path": "assets/models/vehicles/README.txt",
+   "size": 290,
+   "sha256": "ae0546284b677beaff30af182238de5db92be953a902b387ee3f0b0574281e1e",
+   "blob": "blobs/ae/ae0546284b677beaff30af182238de5db92be953a902b387ee3f0b0574281e1e.gz",
+   "blobSize": 215
   },
   {
    "path": "assets/sounds/sifa.mp3",
@@ -570,23 +577,23 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 14786560,
-   "sha256": "fcfbcfdf50984b5c009ed44461147ddc465ce6592466baf6039c0cc8d5eca143",
-   "blob": "blobs/fc/fcfbcfdf50984b5c009ed44461147ddc465ce6592466baf6039c0cc8d5eca143.gz",
-   "blobSize": 6754258
+   "size": 14980096,
+   "sha256": "d774404543e21724ecfbf1eaeca69c1e9259d8ea7079e532fe6c45dce9d285a1",
+   "blob": "blobs/d7/d774404543e21724ecfbf1eaeca69c1e9259d8ea7079e532fe6c45dce9d285a1.gz",
+   "blobSize": 6844678
   },
   {
    "path": "stw_server.exe",
-   "size": 5933056,
-   "sha256": "e4462ca8103a0630ec43c2584fe39403b3e844a119d9ab200ad4da736af0d028",
-   "blob": "blobs/e4/e4462ca8103a0630ec43c2584fe39403b3e844a119d9ab200ad4da736af0d028.gz",
-   "blobSize": 2601688
+   "size": 5951488,
+   "sha256": "c17d832df51296a9881fe3ef8214c03111db16470d7a62197105ad317785f333",
+   "blob": "blobs/c1/c17d832df51296a9881fe3ef8214c03111db16470d7a62197105ad317785f333.gz",
+   "blobSize": 2611221
   },
   {
    "path": "stw_updater.exe",
    "size": 1653248,
-   "sha256": "b0e807b26788b82e0fc7b852c82ec58940a7b8027eddb6c7b050d31d8dc2f7c2",
-   "blob": "blobs/b0/b0e807b26788b82e0fc7b852c82ec58940a7b8027eddb6c7b050d31d8dc2f7c2.gz",
+   "sha256": "5d40954bff71982e950537605f1525aca57e7747a9b56be8a683f0ce293e8ec3",
+   "blob": "blobs/5d/5d40954bff71982e950537605f1525aca57e7747a9b56be8a683f0ce293e8ec3.gz",
    "blobSize": 647048
   },
   {
@@ -599,9 +606,9 @@
   {
    "path": "version.json",
    "size": 174,
-   "sha256": "240e30fbbd10ee8ce8f792d66b9f9d217b69ae7d77a121614b90ca7680c33fab",
-   "blob": "blobs/24/240e30fbbd10ee8ce8f792d66b9f9d217b69ae7d77a121614b90ca7680c33fab.gz",
-   "blobSize": 151
+   "sha256": "2869dac936a8886f737686ac6503a4fdcc0387c476139fbaa4e5751114077312",
+   "blob": "blobs/28/2869dac936a8886f737686ac6503a4fdcc0387c476139fbaa4e5751114077312.gz",
+   "blobSize": 150
   }
  ]
 }

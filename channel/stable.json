@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b54-92899d6",
- "build": 54,
+ "version": "b55-9059c23",
+ "build": 55,
  "date": "2026-12-02",
- "commit": "92899d6",
- "changelog": "Fahrstraßen, die der Spieler stellt, verschließen nur noch den eigenen Fahrweg: kein Flankenschutz, kein Durchrutschweg",
- "manifest": "manifests/b54-92899d6-windows-x64.json",
+ "commit": "9059c23",
+ "changelog": "Fahrgastmodus: bei offenen Türen einsteigen, im Zug mitfahren und aussteigen; Türen öffnen bei allen Fahrzeugen; Netzkarte mit Verbindungen auf G; Wachsam blinkt nicht und macht keinen Ton",
+ "manifest": "manifests/b55-9059c23-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b54-92899d6",
-   "build": 54,
-   "manifest": "manifests/b54-92899d6-windows-x64.json",
-   "sha256": "f58cfb03b84d309e76e9db16f268a185be72d5086d6f501f7f53b358bdf197e2",
-   "size": 105315708
+   "version": "b55-9059c23",
+   "build": 55,
+   "manifest": "manifests/b55-9059c23-windows-x64.json",
+   "sha256": "a9e3ccdec7d80c866c1f9f43e47d575625e43d9f9730678bb29a7aeb5307c6b0",
+   "size": 105382780
   }
  },
  "history": [
+  {
+   "build": 55,
+   "version": "b55-9059c23",
+   "date": "2026-12-02",
+   "changelog": "Fahrgastmodus: bei offenen Türen einsteigen, im Zug mitfahren und aussteigen; Türen öffnen bei allen Fahrzeugen; Netzkarte mit Verbindungen auf G; Wachsam blinkt nicht und macht keinen Ton"
+  },
   {
    "build": 54,
    "version": "b54-92899d6",
@@ -131,12 +137,6 @@
    "version": "b36-1103be6",
    "date": "2026-11-30",
    "changelog": "3D-Performance: große Bahnhöfe mehr als doppelt so schnell (Signallampen gebündelt gezeichnet, Sichtfeld-Culling, Detailgrenze korrigiert); leuchtende Signallinsen jetzt sichtbar"
-  },
-  {
-   "build": 35,
-   "version": "b35-e9d8326",
-   "date": "2026-11-30",
-   "changelog": "Performance: 3D-Stellwerksraum fast doppelt so schnell (Tiefen-Vorpass), 2D-Stelltisch und Zeitraffer gut doppelt so schnell, große Bahnhöfe in 3D schneller; Hoch rendert auf normalen Bildschirmen mit 1,5x statt 2x; neue Auto-Qualität senkt die 3D-Stufe automatisch bei Ruckeln (Einstellungen > Grafik)"
   }
  ]
 }
