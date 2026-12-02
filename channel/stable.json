@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b46-5b97002",
- "build": 46,
- "date": "2026-12-01",
- "commit": "5b97002",
- "changelog": "Neues digitales Fahrdisplay für Dieseltriebwagen und Lokomotiven; Digitalgeschwindigkeit jetzt auch im 2D-Führerstand immer sichtbar.",
- "manifest": "manifests/b46-5b97002-windows-x64.json",
+ "version": "b47-5a10961",
+ "build": 47,
+ "date": "2026-12-02",
+ "commit": "5a10961",
+ "changelog": "Fahrdisplay im Führerstand nach Originalfoto: korrekte Proportionen, Zugkraft und E-Bremse live, Sicherungen für Sifa/PZB/LZB",
+ "manifest": "manifests/b47-5a10961-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b46-5b97002",
-   "build": 46,
-   "manifest": "manifests/b46-5b97002-windows-x64.json",
-   "sha256": "bac8a1b803b4dfbe1968c11435ae00025b2743dc1b5f299f6bbd196a4a26d7b3",
-   "size": 105156698
+   "version": "b47-5a10961",
+   "build": 47,
+   "manifest": "manifests/b47-5a10961-windows-x64.json",
+   "sha256": "da8f4b36fe46aa9a67496a5719206ed148193d8c05ff51b0505f16572812b7e1",
+   "size": 105160282
   }
  },
  "history": [
+  {
+   "build": 47,
+   "version": "b47-5a10961",
+   "date": "2026-12-02",
+   "changelog": "Fahrdisplay im Führerstand nach Originalfoto: korrekte Proportionen, Zugkraft und E-Bremse live, Sicherungen für Sifa/PZB/LZB"
+  },
   {
    "build": 46,
    "version": "b46-5b97002",
@@ -131,12 +137,6 @@
    "version": "b28-c1fd77d",
    "date": "2026-11-30",
    "changelog": "3D-Stellwerk: neue Beleuchtung und Materialien (Sonne durch die Fenster, Deckenleuchten, Glanz, Schatten, leuchtende Tischlampen), Qualitätsstufen Niedrig/Mittel/Hoch/Ultra; Software-Grafik nutzt automatisch Niedrig"
-  },
-  {
-   "build": 27,
-   "version": "b27-17ddfb0",
-   "date": "2026-11-30",
-   "changelog": "Zugnummern nur noch in den Zugnummernfeldern (Fortschaltung von Feld zu Feld) in 2D, 3D-Stelltisch und ESTW; Einstellung Grafik → Anzeige für die alte Anzeige am Zug"
   }
  ]
 }
