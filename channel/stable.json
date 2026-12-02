@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b51-f0a21f3",
- "build": 51,
+ "version": "b52-dc7091f",
+ "build": 52,
  "date": "2026-12-02",
- "commit": "f0a21f3",
- "changelog": "Der Begriff Startprogramm wird nirgends mehr angezeigt (MFA und PZB-Meldungen)",
- "manifest": "manifests/b51-f0a21f3-windows-x64.json",
+ "commit": "dc7091f",
+ "changelog": "Neue Physik: Bremsfading, Wirbelstrombremse (ICE 3), Tunnelwiderstand, Wetter mit Schiene (nass, Laub, Eis) und Wind im Setup; Fahrzeugmodelle als glTF ladbar",
+ "manifest": "manifests/b52-dc7091f-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b51-f0a21f3",
-   "build": 51,
-   "manifest": "manifests/b51-f0a21f3-windows-x64.json",
-   "sha256": "c891cfaafec251a75c62a57083d33a7f66a25b8a91c29d15c17557c6229f7cae",
-   "size": 105170522
+   "version": "b52-dc7091f",
+   "build": 52,
+   "manifest": "manifests/b52-dc7091f-windows-x64.json",
+   "sha256": "aec69292144e053eebc045ab3e9d4ec6dbebc1746e5b44a565539718fdc7e1e0",
+   "size": 105239420
   }
  },
  "history": [
+  {
+   "build": 52,
+   "version": "b52-dc7091f",
+   "date": "2026-12-02",
+   "changelog": "Neue Physik: Bremsfading, Wirbelstrombremse (ICE 3), Tunnelwiderstand, Wetter mit Schiene (nass, Laub, Eis) und Wind im Setup; Fahrzeugmodelle als glTF ladbar"
+  },
   {
    "build": 51,
    "version": "b51-f0a21f3",
@@ -131,12 +137,6 @@
    "version": "b33-17d3be3",
    "date": "2026-11-30",
    "changelog": "Ks-Signale nach Ril 301: richtige Lampenanordnung, Ks 1 blinkt nur mit Zs 3v (gelbe Ziffer), Kennlicht, Zusatzlicht bei verkürztem Bremsweg, weißer Schirmrand, Mastschild mit Dreieck; Zs 1/Zs 7 nur wo vorhanden; Fahrhilfe/Tooltip zeigen das volle Signalbild; Stellwerk-Bau: Ks-Signaltypen, Optionen verkürzter Bremsweg/Kennlicht, Prüfungen"
-  },
-  {
-   "build": 32,
-   "version": "b32-fa2b158",
-   "date": "2026-11-30",
-   "changelog": "Rangiersignale: Ls/Sh-Bauform und Sh 1 am Hauptsignal im Stellwerk-Bau, Rangierstraßen-Prüfungen, Sh 1 in 3D an H/V und Ks, Rangierfahrt-Anzeige im Führerstand; Signale rasten im Stellwerk-Bau ein (Grenzzeichen, Prellbock, Bahnsteigende, Isolierstoß), verschiebbar, R dreht, Alt/Shift frei"
   }
  ]
 }
