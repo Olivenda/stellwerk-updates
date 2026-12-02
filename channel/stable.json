@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b56-f50e80f",
- "build": 56,
+ "version": "b57-d599803",
+ "build": 57,
  "date": "2026-12-02",
- "commit": "f50e80f",
- "changelog": "1000 Hz nur noch am gelben Ks-Hauptsignal (nicht am Vorsignal); Zeit mit + und - schneller/langsamer (auch zu Fuß und im Zug); Gleis wechseln mit T und in der Netzkarte; neuer Zuginnenraum mit Sitzgruppen, Tischen und Gepäckablagen",
- "manifest": "manifests/b56-f50e80f-windows-x64.json",
+ "commit": "d599803",
+ "changelog": "Zugzielanzeiger repariert: Text richtig herum, auch von hinten lesbar, kein Flackern, besseres Layout",
+ "manifest": "manifests/b57-d599803-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b56-f50e80f",
-   "build": 56,
-   "manifest": "manifests/b56-f50e80f-windows-x64.json",
-   "sha256": "73231aba8cc182de7873dd5cf14a6b8d062cfa23069ca93923242f650166d164",
+   "version": "b57-d599803",
+   "build": 57,
+   "manifest": "manifests/b57-d599803-windows-x64.json",
+   "sha256": "59f63c6368d633055d652f89b6fe7695a155da5a5367601d84fef7897d3ab198",
    "size": 105389436
   }
  },
  "history": [
+  {
+   "build": 57,
+   "version": "b57-d599803",
+   "date": "2026-12-02",
+   "changelog": "Zugzielanzeiger repariert: Text richtig herum, auch von hinten lesbar, kein Flackern, besseres Layout"
+  },
   {
    "build": 56,
    "version": "b56-f50e80f",
@@ -131,12 +137,6 @@
    "version": "b38-2d8cba3",
    "date": "2026-11-30",
    "changelog": "Multiplayer: Züge fahren bei Clients flüssig statt ruckelnd (Vorausberechnung zwischen den Netz-Updates). 3D: echte Kantenglättung (MSAA) im Stellwerksraum und in der 3D-Welt – nicht mehr pixelig, Tischbeschriftung schärfer."
-  },
-  {
-   "build": 37,
-   "version": "b37-0aa28a3",
-   "date": "2026-11-30",
-   "changelog": "Multiplayer: deutlich weniger Lag – Zustandsmeldungen nur noch als Änderungen (~10x weniger Daten), Stellwerksaktionen erscheinen sofort bei allen Spielern"
   }
  ]
 }
