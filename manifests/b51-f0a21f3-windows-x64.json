@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b46-5b97002",
- "build": 46,
- "date": "2026-12-01",
- "commit": "5b97002",
+ "version": "b51-f0a21f3",
+ "build": 51,
+ "date": "2026-12-02",
+ "commit": "f0a21f3",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -570,23 +570,23 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 14774784,
-   "sha256": "790a8692c3ea0643ffcacca7eca7a00717fbcd335109fcea14f05939d2111fba",
-   "blob": "blobs/79/790a8692c3ea0643ffcacca7eca7a00717fbcd335109fcea14f05939d2111fba.gz",
-   "blobSize": 6748119
+   "size": 14786560,
+   "sha256": "066ebfb3e18c8bbd30863fcc20d976e76f4b48d44fe8fd1a56381b041be8b238",
+   "blob": "blobs/06/066ebfb3e18c8bbd30863fcc20d976e76f4b48d44fe8fd1a56381b041be8b238.gz",
+   "blobSize": 6754261
   },
   {
    "path": "stw_server.exe",
-   "size": 5931008,
-   "sha256": "95b2bbee8a21db6e61f452c7f9d7aab82a9173b49617bd0b0eb6481c7717ee98",
-   "blob": "blobs/95/95b2bbee8a21db6e61f452c7f9d7aab82a9173b49617bd0b0eb6481c7717ee98.gz",
-   "blobSize": 2601784
+   "size": 5933056,
+   "sha256": "3ea09dc808bb23d28a0dc3c4b718ccd7ce49f7f7640dcfc42928d3e2dc49e2a8",
+   "blob": "blobs/3e/3ea09dc808bb23d28a0dc3c4b718ccd7ce49f7f7640dcfc42928d3e2dc49e2a8.gz",
+   "blobSize": 2601681
   },
   {
    "path": "stw_updater.exe",
    "size": 1653248,
-   "sha256": "e11f0e787c24ee663cfebd9de08f89fb433d3955b86cc419f6171b8c094c1607",
-   "blob": "blobs/e1/e11f0e787c24ee663cfebd9de08f89fb433d3955b86cc419f6171b8c094c1607.gz",
+   "sha256": "a4009d72755615669d89d257d530c3ee2b1d2c57df0ebb077a9be6c43afcef31",
+   "blob": "blobs/a4/a4009d72755615669d89d257d530c3ee2b1d2c57df0ebb077a9be6c43afcef31.gz",
    "blobSize": 647047
   },
   {
@@ -599,9 +599,9 @@
   {
    "path": "version.json",
    "size": 174,
-   "sha256": "6fa1655b4761aafc4e97f4c218f0c9839ebfede7cb95ecbb2cfc21ad12733f57",
-   "blob": "blobs/6f/6fa1655b4761aafc4e97f4c218f0c9839ebfede7cb95ecbb2cfc21ad12733f57.gz",
-   "blobSize": 151
+   "sha256": "903fb3bd3f662c5c11a3ea80dfb2823b9b7fbb4816f7c7f1c8174bbb46fef9da",
+   "blob": "blobs/90/903fb3bd3f662c5c11a3ea80dfb2823b9b7fbb4816f7c7f1c8174bbb46fef9da.gz",
+   "blobSize": 150
   }
  ]
 }
