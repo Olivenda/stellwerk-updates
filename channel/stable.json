@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b55-9059c23",
- "build": 55,
+ "version": "b56-f50e80f",
+ "build": 56,
  "date": "2026-12-02",
- "commit": "9059c23",
- "changelog": "Fahrgastmodus: bei offenen Türen einsteigen, im Zug mitfahren und aussteigen; Türen öffnen bei allen Fahrzeugen; Netzkarte mit Verbindungen auf G; Wachsam blinkt nicht und macht keinen Ton",
- "manifest": "manifests/b55-9059c23-windows-x64.json",
+ "commit": "f50e80f",
+ "changelog": "1000 Hz nur noch am gelben Ks-Hauptsignal (nicht am Vorsignal); Zeit mit + und - schneller/langsamer (auch zu Fuß und im Zug); Gleis wechseln mit T und in der Netzkarte; neuer Zuginnenraum mit Sitzgruppen, Tischen und Gepäckablagen",
+ "manifest": "manifests/b56-f50e80f-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b55-9059c23",
-   "build": 55,
-   "manifest": "manifests/b55-9059c23-windows-x64.json",
-   "sha256": "a9e3ccdec7d80c866c1f9f43e47d575625e43d9f9730678bb29a7aeb5307c6b0",
-   "size": 105382780
+   "version": "b56-f50e80f",
+   "build": 56,
+   "manifest": "manifests/b56-f50e80f-windows-x64.json",
+   "sha256": "73231aba8cc182de7873dd5cf14a6b8d062cfa23069ca93923242f650166d164",
+   "size": 105389436
   }
  },
  "history": [
+  {
+   "build": 56,
+   "version": "b56-f50e80f",
+   "date": "2026-12-02",
+   "changelog": "1000 Hz nur noch am gelben Ks-Hauptsignal (nicht am Vorsignal); Zeit mit + und - schneller/langsamer (auch zu Fuß und im Zug); Gleis wechseln mit T und in der Netzkarte; neuer Zuginnenraum mit Sitzgruppen, Tischen und Gepäckablagen"
+  },
   {
    "build": 55,
    "version": "b55-9059c23",
@@ -131,12 +137,6 @@
    "version": "b37-0aa28a3",
    "date": "2026-11-30",
    "changelog": "Multiplayer: deutlich weniger Lag – Zustandsmeldungen nur noch als Änderungen (~10x weniger Daten), Stellwerksaktionen erscheinen sofort bei allen Spielern"
-  },
-  {
-   "build": 36,
-   "version": "b36-1103be6",
-   "date": "2026-11-30",
-   "changelog": "3D-Performance: große Bahnhöfe mehr als doppelt so schnell (Signallampen gebündelt gezeichnet, Sichtfeld-Culling, Detailgrenze korrigiert); leuchtende Signallinsen jetzt sichtbar"
   }
  ]
 }
