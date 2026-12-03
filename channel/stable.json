@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b57-d599803",
- "build": 57,
- "date": "2026-12-02",
- "commit": "d599803",
- "changelog": "Zugzielanzeiger repariert: Text richtig herum, auch von hinten lesbar, kein Flackern, besseres Layout",
- "manifest": "manifests/b57-d599803-windows-x64.json",
+ "version": "b58-0319ffd",
+ "build": 58,
+ "date": "2026-12-03",
+ "commit": "0319ffd",
+ "changelog": "Im eigenen Stellwerk müssen Züge nicht mehr angenommen werden: Einfahranfragen sind standardmäßig aus (in den Einstellungen wieder einschaltbar)",
+ "manifest": "manifests/b58-0319ffd-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b57-d599803",
-   "build": 57,
-   "manifest": "manifests/b57-d599803-windows-x64.json",
-   "sha256": "59f63c6368d633055d652f89b6fe7695a155da5a5367601d84fef7897d3ab198",
+   "version": "b58-0319ffd",
+   "build": 58,
+   "manifest": "manifests/b58-0319ffd-windows-x64.json",
+   "sha256": "b530d73b9080b1b4d30e2381c2e83fe488c04eeb6b32abf781c22b370f90216e",
    "size": 105389436
   }
  },
  "history": [
+  {
+   "build": 58,
+   "version": "b58-0319ffd",
+   "date": "2026-12-03",
+   "changelog": "Im eigenen Stellwerk müssen Züge nicht mehr angenommen werden: Einfahranfragen sind standardmäßig aus (in den Einstellungen wieder einschaltbar)"
+  },
   {
    "build": 57,
    "version": "b57-d599803",
@@ -131,12 +137,6 @@
    "version": "b39-3648fb6",
    "date": "2026-11-30",
    "changelog": "Mehrspieler-Lag behoben: nur noch Änderungen statt ganzer Zustand, Server staut nichts mehr bei langsamer Leitung (immer der neueste Stand); sofortige Rückmeldung nach Bedienhandlung; Bildrate folgt dem Bildschirm (120 Hz), neue Einstellung Bildrate"
-  },
-  {
-   "build": 38,
-   "version": "b38-2d8cba3",
-   "date": "2026-11-30",
-   "changelog": "Multiplayer: Züge fahren bei Clients flüssig statt ruckelnd (Vorausberechnung zwischen den Netz-Updates). 3D: echte Kantenglättung (MSAA) im Stellwerksraum und in der 3D-Welt – nicht mehr pixelig, Tischbeschriftung schärfer."
   }
  ]
 }
