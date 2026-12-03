@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b59-8b96e54",
- "build": 59,
+ "version": "b60-c3c2dc5",
+ "build": 60,
  "date": "2026-12-03",
- "commit": "8b96e54",
- "changelog": "Freie Zielwahl: ein beliebiges Ziel anklicken, das Stellwerk stellt die Fahrstraßen bis dorthin als Kette (jede Etappe wird wie sonst geprüft); keine Ziele-laut-Verzeichnis-Sperre mehr",
- "manifest": "manifests/b59-8b96e54-windows-x64.json",
+ "commit": "c3c2dc5",
+ "changelog": "Gießen-Bergwald: deutlich mehr Signale (Ausfahrsignale K und H, Zwischensignale), Rangiergleise wieder da, aufgeräumteres Gleisbild",
+ "manifest": "manifests/b60-c3c2dc5-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b59-8b96e54",
-   "build": 59,
-   "manifest": "manifests/b59-8b96e54-windows-x64.json",
-   "sha256": "850908960a6dc49a03e025c23b653a038bde804ea021edff450d205d840774ee",
-   "size": 105484156
+   "version": "b60-c3c2dc5",
+   "build": 60,
+   "manifest": "manifests/b60-c3c2dc5-windows-x64.json",
+   "sha256": "b86fd4f3fb28e78afc2ddc55c8809bcbebf4cf00e899760c51d59533bc770b68",
+   "size": 105489537
   }
  },
  "history": [
+  {
+   "build": 60,
+   "version": "b60-c3c2dc5",
+   "date": "2026-12-03",
+   "changelog": "Gießen-Bergwald: deutlich mehr Signale (Ausfahrsignale K und H, Zwischensignale), Rangiergleise wieder da, aufgeräumteres Gleisbild"
+  },
   {
    "build": 59,
    "version": "b59-8b96e54",
@@ -131,12 +137,6 @@
    "version": "b41-7051baf",
    "date": "2026-12-01",
    "changelog": "Schnellerer Multiplayer-Beitritt bei langsamen Leitungen, weniger CPU-Last im Client und korrigierte Zugerkennung am Gegengleis-Signal."
-  },
-  {
-   "build": 40,
-   "version": "b40-7ed519f",
-   "date": "2026-12-01",
-   "changelog": "Software-Grafik braucht deutlich weniger CPU (max. 30 Bilder/s, begrenzte Render-Threads); Hinweis im Hauptmenü mit Knopf 'Mit Grafikkarte neu starten'."
   }
  ]
 }
