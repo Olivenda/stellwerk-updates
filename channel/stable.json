@@ -2,22 +2,34 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b60-c3c2dc5",
- "build": 60,
+ "version": "b62-c6670fe",
+ "build": 62,
  "date": "2026-12-03",
- "commit": "c3c2dc5",
- "changelog": "Gießen-Bergwald: deutlich mehr Signale (Ausfahrsignale K und H, Zwischensignale), Rangiergleise wieder da, aufgeräumteres Gleisbild",
- "manifest": "manifests/b60-c3c2dc5-windows-x64.json",
+ "commit": "c6670fe",
+ "changelog": "Stelltisch 2D: dunkle ESTW-Monitore, Gleistasten ohne Überdeckung, München Hbf schneller; 3D-Stellwerksraum: Sitzproportionen, Drehstuhl, Heizkörper; Führerstand: neu geordnete Pulte, Druckmesser, Regentropfen, Tacho bis Vmax; Fehlerbehebungen",
+ "manifest": "manifests/b62-c6670fe-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b60-c3c2dc5",
-   "build": 60,
-   "manifest": "manifests/b60-c3c2dc5-windows-x64.json",
-   "sha256": "b86fd4f3fb28e78afc2ddc55c8809bcbebf4cf00e899760c51d59533bc770b68",
-   "size": 105489537
+   "version": "b62-c6670fe",
+   "build": 62,
+   "manifest": "manifests/b62-c6670fe-windows-x64.json",
+   "sha256": "aa4f39bf2d7d8eb0966ff434b9dd7024efecb1116036552240a710236f541986",
+   "size": 105878032
   }
  },
  "history": [
+  {
+   "build": 62,
+   "version": "b62-c6670fe",
+   "date": "2026-12-03",
+   "changelog": "Stelltisch 2D: dunkle ESTW-Monitore, Gleistasten ohne Überdeckung, München Hbf schneller; 3D-Stellwerksraum: Sitzproportionen, Drehstuhl, Heizkörper; Führerstand: neu geordnete Pulte, Druckmesser, Regentropfen, Tacho bis Vmax; Fehlerbehebungen"
+  },
+  {
+   "build": 61,
+   "version": "b61-b3a3296",
+   "date": "2026-12-03",
+   "changelog": "Regelmäßiger Verkehr: Fahrpläne laufen bis 12:30 (auch dünn bediente Strecken haben mehr Züge); Züge müssen nicht mehr angenommen werden, nur Gegengleis und Richtungswechsel; mehrere Verklemmungen behoben"
+  },
   {
    "build": 60,
    "version": "b60-c3c2dc5",
@@ -125,18 +137,6 @@
    "version": "b43-58983f7",
    "date": "2026-12-01",
    "changelog": "Neues digitales Fahrdisplay für BR 423 und ET 425. Der Neustart mit Grafikkarte prüft Hardware-OpenGL im sicheren Fenstermodus und meldet Grafikfehler direkt."
-  },
-  {
-   "build": 42,
-   "version": "b42-2c39bd9",
-   "date": "2026-12-01",
-   "changelog": "3D-Welt und Stellwerksraum entlastet. Der Kompatibilitätsmodus rendert mit halber Auflösung je Achse, Niedrig zeichnet weniger entfernte Details, und die automatische Grafikqualität reagiert schneller auf niedrige FPS."
-  },
-  {
-   "build": 41,
-   "version": "b41-7051baf",
-   "date": "2026-12-01",
-   "changelog": "Schnellerer Multiplayer-Beitritt bei langsamen Leitungen, weniger CPU-Last im Client und korrigierte Zugerkennung am Gegengleis-Signal."
   }
  ]
 }
