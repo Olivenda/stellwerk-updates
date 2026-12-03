@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b63-a91851d",
- "build": 63,
+ "version": "b64-a91851d",
+ "build": 64,
  "date": "2026-12-03",
  "commit": "a91851d",
- "changelog": "Fahrzeugmodelle: realistische Drehgestelle, Radsätze und Kupplungen, ICE 3 in echten Maßen, eigene Fronten für ET 425, VT 642 und LINT 41, Dreilicht-Spitzensignal, Loks deutlicher unterscheidbar, beleuchtete Fenster bei Nacht, keine Lücken zwischen Wagen in Kurven",
- "manifest": "manifests/b63-a91851d-windows-x64.json",
+ "changelog": "Fehlerbehebungen und Verbesserungen",
+ "manifest": "manifests/b64-a91851d-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b63-a91851d",
-   "build": 63,
-   "manifest": "manifests/b63-a91851d-windows-x64.json",
-   "sha256": "96328cd8b3850233e22b165cdb6e9253b9f12d6c2a4ae935da3fa533bcf76f4d",
+   "version": "b64-a91851d",
+   "build": 64,
+   "manifest": "manifests/b64-a91851d-windows-x64.json",
+   "sha256": "c183a54f865710054c59caf03a2786520534ce6baabcdc88f31fdf83a96291d3",
    "size": 105897488
   }
  },
  "history": [
+  {
+   "build": 64,
+   "version": "b64-a91851d",
+   "date": "2026-12-03",
+   "changelog": "Fehlerbehebungen und Verbesserungen"
+  },
   {
    "build": 63,
    "version": "b63-a91851d",
@@ -131,12 +137,6 @@
    "version": "b45-d4b94df",
    "date": "2026-12-01",
    "changelog": "Updater repariert beschädigte vorbereitete Dateien aus dem geprüften Download-Cache."
-  },
-  {
-   "build": 44,
-   "version": "b44-9931cbe",
-   "date": "2026-12-01",
-   "changelog": "Schärfere 3D-Ansichten: Ultra nutzt Überabtastung auch im sicheren GPU-Modus und volle Auflösung im Software-Modus. Die automatische Qualität senkt Ultra nicht mehr ab."
   }
  ]
 }
