@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "product": "StellwerkUndStrecke",
+ "channel": "experimental",
+ "version": "b68-a0d1fcd",
+ "build": 68,
+ "date": "2026-12-04",
+ "commit": "a0d1fcd",
+ "changelog": "Vorschau-Kanal: gleicher Stand wie die stabile Version – Züge fahren ruhiger, Befehl 40 ohne Zwangsbremsung, 1000 Hz an Vr 0, neue Strecke Hamburg Hbf, EBuLa-Hektometertafeln, ICE-3-E-Bremse.",
+ "manifest": "manifests/b68-a0d1fcd-windows-x64.json",
+ "platforms": {
+  "windows-x64": {
+   "version": "b68-a0d1fcd",
+   "build": 68,
+   "manifest": "manifests/b68-a0d1fcd-windows-x64.json",
+   "sha256": "5bb52b5f565afcfb21f8ba7f1887e4a28f07c6f4fdfb9b1b80d3e2871ea346da",
+   "size": 106164187
+  }
+ },
+ "history": [
+  {
+   "build": 68,
+   "version": "b68-a0d1fcd",
+   "date": "2026-12-04",
+   "changelog": "Vorschau-Kanal: gleicher Stand wie die stabile Version – Züge fahren ruhiger, Befehl 40 ohne Zwangsbremsung, 1000 Hz an Vr 0, neue Strecke Hamburg Hbf, EBuLa-Hektometertafeln, ICE-3-E-Bremse."
+  }
+ ]
+}
