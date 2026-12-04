@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b65-1236fba",
- "build": 65,
+ "version": "b66-1236fba",
+ "build": 66,
  "date": "2026-12-04",
  "commit": "1236fba",
- "changelog": "EBuLa nach DB-Vorbild mit Tag-/Nachtansicht und bedienbaren Fahrplanseiten; MFA, Diagnosedisplays und GSM-R überarbeitet.",
- "manifest": "manifests/b65-1236fba-windows-x64.json",
+ "changelog": "Fehlerbehebungen und Verbesserungen",
+ "manifest": "manifests/b66-1236fba-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b65-1236fba",
-   "build": 65,
-   "manifest": "manifests/b65-1236fba-windows-x64.json",
-   "sha256": "e4e515cff870ae7f7ec9692b674d829641f25fc60ece5aa87779c8fa30c16884",
-   "size": 105921040
+   "version": "b66-1236fba",
+   "build": 66,
+   "manifest": "manifests/b66-1236fba-windows-x64.json",
+   "sha256": "70e07fdbe1d47a8a3dfc7ae3f49994df450d3106829e3382ff6e5616e0ecb400",
+   "size": 106164175
   }
  },
  "history": [
+  {
+   "build": 66,
+   "version": "b66-1236fba",
+   "date": "2026-12-04",
+   "changelog": "Fehlerbehebungen und Verbesserungen"
+  },
   {
    "build": 65,
    "version": "b65-1236fba",
@@ -131,12 +137,6 @@
    "version": "b47-5a10961",
    "date": "2026-12-02",
    "changelog": "Fahrdisplay im Führerstand nach Originalfoto: korrekte Proportionen, Zugkraft und E-Bremse live, Sicherungen für Sifa/PZB/LZB"
-  },
-  {
-   "build": 46,
-   "version": "b46-5b97002",
-   "date": "2026-12-01",
-   "changelog": "Neues digitales Fahrdisplay für Dieseltriebwagen und Lokomotiven; Digitalgeschwindigkeit jetzt auch im 2D-Führerstand immer sichtbar."
   }
  ]
 }

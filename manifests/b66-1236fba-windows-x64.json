@@ -1,10 +1,10 @@
 {
  "format": 1,
  "product": "StellwerkUndStrecke",
- "version": "b61-b3a3296",
- "build": 61,
- "date": "2026-12-03",
- "commit": "b3a3296",
+ "version": "b66-1236fba",
+ "build": 66,
+ "date": "2026-12-04",
+ "commit": "1236fba",
  "platform": "windows-x64",
  "launch": "stw_client.exe",
  "files": [
@@ -143,10 +143,10 @@
   },
   {
    "path": "content/au_altenkirchen/route.json",
-   "size": 115414,
-   "sha256": "16dc90f42552df2fe54479a8284b6bda0035f6d44206a7db4b27024e50d1fc4c",
-   "blob": "blobs/16/16dc90f42552df2fe54479a8284b6bda0035f6d44206a7db4b27024e50d1fc4c.gz",
-   "blobSize": 24162
+   "size": 115415,
+   "sha256": "ae430d35c39139b534f5ba89609369023d3c86404da321fea63ebf0d4124da1a",
+   "blob": "blobs/ae/ae430d35c39139b534f5ba89609369023d3c86404da321fea63ebf0d4124da1a.gz",
+   "blobSize": 24158
   },
   {
    "path": "content/au_altenkirchen/timetable.json",
@@ -266,6 +266,27 @@
    "sha256": "541a80d38d24288fc5cd7530124cfa9bcb824147c9b94e624edf7a3262dead8c",
    "blob": "blobs/54/541a80d38d24288fc5cd7530124cfa9bcb824147c9b94e624edf7a3262dead8c.gz",
    "blobSize": 2751
+  },
+  {
+   "path": "content/hamburg_hbf/IMPORT_NOTES.md",
+   "size": 16527,
+   "sha256": "c35786cb1d074ddd08032b41238a5d3ef407ee5e50e89dc5a378bf90add341a5",
+   "blob": "blobs/c3/c35786cb1d074ddd08032b41238a5d3ef407ee5e50e89dc5a378bf90add341a5.gz",
+   "blobSize": 2710
+  },
+  {
+   "path": "content/hamburg_hbf/route.json",
+   "size": 218830,
+   "sha256": "30f49a3e19c3b04e9339d90d7df6f919adb9523208f0a8fc7c8a5041a3c39fc2",
+   "blob": "blobs/30/30f49a3e19c3b04e9339d90d7df6f919adb9523208f0a8fc7c8a5041a3c39fc2.gz",
+   "blobSize": 33867
+  },
+  {
+   "path": "content/hamburg_hbf/timetable.json",
+   "size": 2454,
+   "sha256": "da62c3023fae56f9e3f3bdca3d7fd3ebeedf785061cf9ec3b59e7a946ffe0b61",
+   "blob": "blobs/da/da62c3023fae56f9e3f3bdca3d7fd3ebeedf785061cf9ec3b59e7a946ffe0b61.gz",
+   "blobSize": 535
   },
   {
    "path": "content/hellertal/IMPORT_NOTES.md",
@@ -500,10 +521,10 @@
   },
   {
    "path": "content/world.json",
-   "size": 3568,
-   "sha256": "d96e639f83fc5f57b90fe6eaafa65f35e681e0670a34dce7bd3c3aaaf4c535ef",
-   "blob": "blobs/d9/d96e639f83fc5f57b90fe6eaafa65f35e681e0670a34dce7bd3c3aaaf4c535ef.gz",
-   "blobSize": 962
+   "size": 3771,
+   "sha256": "99b52dba64366ce95fb7c730baf0f65c8831ea5e32c1b501759be1aad598d14a",
+   "blob": "blobs/99/99b52dba64366ce95fb7c730baf0f65c8831ea5e32c1b501759be1aad598d14a.gz",
+   "blobSize": 1042
   },
   {
    "path": "content/worlds/talbahn_doppel.json",
@@ -577,24 +598,24 @@
   },
   {
    "path": "stw_client.exe",
-   "size": 15041536,
-   "sha256": "6d16b48cd4add9272b875f8b8206acca2425f7d82175ae2614e3e6769cac174b",
-   "blob": "blobs/6d/6d16b48cd4add9272b875f8b8206acca2425f7d82175ae2614e3e6769cac174b.gz",
-   "blobSize": 6874597
+   "size": 15106560,
+   "sha256": "d6bd95079d5216e613804650c70a688aef2266c26b14ba487c123967ce3f4fdb",
+   "blob": "blobs/d6/d6bd95079d5216e613804650c70a688aef2266c26b14ba487c123967ce3f4fdb.gz",
+   "blobSize": 6914557
   },
   {
    "path": "stw_server.exe",
-   "size": 5992448,
-   "sha256": "40b5397a70311a3c949d48a429c9cb29d5fc92da27cec33cf1432aff10fd8771",
-   "blob": "blobs/40/40b5397a70311a3c949d48a429c9cb29d5fc92da27cec33cf1432aff10fd8771.gz",
-   "blobSize": 2629772
+   "size": 5992960,
+   "sha256": "244e408178836f45068067ded146ce7c9af01b44930a13b948cd905fdf8f21e0",
+   "blob": "blobs/24/244e408178836f45068067ded146ce7c9af01b44930a13b948cd905fdf8f21e0.gz",
+   "blobSize": 2630696
   },
   {
    "path": "stw_updater.exe",
    "size": 1653248,
-   "sha256": "e4bc03020b75d513a46c87616ed589a573c02ffb6d5ae07b8a232264ddfb74b4",
-   "blob": "blobs/e4/e4bc03020b75d513a46c87616ed589a573c02ffb6d5ae07b8a232264ddfb74b4.gz",
-   "blobSize": 647048
+   "sha256": "0e17d0e2fb640870799fe0b622a128f76b1c0f798547392b9cb57033ad91ce10",
+   "blob": "blobs/0e/0e17d0e2fb640870799fe0b622a128f76b1c0f798547392b9cb57033ad91ce10.gz",
+   "blobSize": 647431
   },
   {
    "path": "update_config.json",
@@ -606,9 +627,9 @@
   {
    "path": "version.json",
    "size": 174,
-   "sha256": "2ba680d6a47273db0924db92d09e200a69f01dbcf4ab09422b694572c7137ff8",
-   "blob": "blobs/2b/2ba680d6a47273db0924db92d09e200a69f01dbcf4ab09422b694572c7137ff8.gz",
-   "blobSize": 150
+   "sha256": "2e309dcf18de8aab13f725c077e8bb7583e9223c327bcbedec8f73d3609a6037",
+   "blob": "blobs/2e/2e309dcf18de8aab13f725c077e8bb7583e9223c327bcbedec8f73d3609a6037.gz",
+   "blobSize": 148
   }
  ]
 }
