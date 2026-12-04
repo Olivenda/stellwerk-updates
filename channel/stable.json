@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b66-1236fba",
- "build": 66,
+ "version": "b67-a0d1fcd",
+ "build": 67,
  "date": "2026-12-04",
- "commit": "1236fba",
- "changelog": "Fehlerbehebungen und Verbesserungen",
- "manifest": "manifests/b66-1236fba-windows-x64.json",
+ "commit": "a0d1fcd",
+ "changelog": "Züge fahren ruhiger (weniger Wackeln an Weichen), Befehl 40 löst keine Zwangsbremsung mehr aus, 1000 Hz an Vr 0, neue Strecke Hamburg Hbf, EBuLa-Hektometertafeln, ICE-3-E-Bremse.",
+ "manifest": "manifests/b67-a0d1fcd-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b66-1236fba",
-   "build": 66,
-   "manifest": "manifests/b66-1236fba-windows-x64.json",
-   "sha256": "70e07fdbe1d47a8a3dfc7ae3f49994df450d3106829e3382ff6e5616e0ecb400",
+   "version": "b67-a0d1fcd",
+   "build": 67,
+   "manifest": "manifests/b67-a0d1fcd-windows-x64.json",
+   "sha256": "8f214aa0175263d18691d5cbbd6a58cf8ca12b00792343e1c659a1fbc644a1b3",
    "size": 106164175
   }
  },
  "history": [
+  {
+   "build": 67,
+   "version": "b67-a0d1fcd",
+   "date": "2026-12-04",
+   "changelog": "Züge fahren ruhiger (weniger Wackeln an Weichen), Befehl 40 löst keine Zwangsbremsung mehr aus, 1000 Hz an Vr 0, neue Strecke Hamburg Hbf, EBuLa-Hektometertafeln, ICE-3-E-Bremse."
+  },
   {
    "build": 66,
    "version": "b66-1236fba",
@@ -131,12 +137,6 @@
    "version": "b48-ec666ff",
    "date": "2026-12-02",
    "changelog": "Sicherungskasten (Sifa/PZB/LZB) sitzt jetzt unten rechts an der Führerstandswand statt auf dem Pult"
-  },
-  {
-   "build": 47,
-   "version": "b47-5a10961",
-   "date": "2026-12-02",
-   "changelog": "Fahrdisplay im Führerstand nach Originalfoto: korrekte Proportionen, Zugkraft und E-Bremse live, Sicherungen für Sifa/PZB/LZB"
   }
  ]
 }
