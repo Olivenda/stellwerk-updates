@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b64-a91851d",
- "build": 64,
- "date": "2026-12-03",
- "commit": "a91851d",
- "changelog": "Fehlerbehebungen und Verbesserungen",
- "manifest": "manifests/b64-a91851d-windows-x64.json",
+ "version": "b65-1236fba",
+ "build": 65,
+ "date": "2026-12-04",
+ "commit": "1236fba",
+ "changelog": "EBuLa nach DB-Vorbild mit Tag-/Nachtansicht und bedienbaren Fahrplanseiten; MFA, Diagnosedisplays und GSM-R überarbeitet.",
+ "manifest": "manifests/b65-1236fba-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b64-a91851d",
-   "build": 64,
-   "manifest": "manifests/b64-a91851d-windows-x64.json",
-   "sha256": "c183a54f865710054c59caf03a2786520534ce6baabcdc88f31fdf83a96291d3",
-   "size": 105897488
+   "version": "b65-1236fba",
+   "build": 65,
+   "manifest": "manifests/b65-1236fba-windows-x64.json",
+   "sha256": "e4e515cff870ae7f7ec9692b674d829641f25fc60ece5aa87779c8fa30c16884",
+   "size": 105921040
   }
  },
  "history": [
+  {
+   "build": 65,
+   "version": "b65-1236fba",
+   "date": "2026-12-04",
+   "changelog": "EBuLa nach DB-Vorbild mit Tag-/Nachtansicht und bedienbaren Fahrplanseiten; MFA, Diagnosedisplays und GSM-R überarbeitet."
+  },
   {
    "build": 64,
    "version": "b64-a91851d",
@@ -131,12 +137,6 @@
    "version": "b46-5b97002",
    "date": "2026-12-01",
    "changelog": "Neues digitales Fahrdisplay für Dieseltriebwagen und Lokomotiven; Digitalgeschwindigkeit jetzt auch im 2D-Führerstand immer sichtbar."
-  },
-  {
-   "build": 45,
-   "version": "b45-d4b94df",
-   "date": "2026-12-01",
-   "changelog": "Updater repariert beschädigte vorbereitete Dateien aus dem geprüften Download-Cache."
   }
  ]
 }
