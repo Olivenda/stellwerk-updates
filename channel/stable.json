@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b67-a0d1fcd",
- "build": 67,
- "date": "2026-12-04",
- "commit": "a0d1fcd",
- "changelog": "Züge fahren ruhiger (weniger Wackeln an Weichen), Befehl 40 löst keine Zwangsbremsung mehr aus, 1000 Hz an Vr 0, neue Strecke Hamburg Hbf, EBuLa-Hektometertafeln, ICE-3-E-Bremse.",
- "manifest": "manifests/b67-a0d1fcd-windows-x64.json",
+ "version": "b69-2882916",
+ "build": 69,
+ "date": "2026-12-05",
+ "commit": "2882916",
+ "changelog": "Zug fahren: jeden Zug der Welt direkt aus einer Liste übernehmen (auch künftige reservieren). Neue durchgehende Züge RE 90 Gießen ↔ Altenkirchen und Altenkirchen → Siegen. Physik: Kupplungs-Längskräfte, Zurückrollen am Berg mit Rollüberwachung, Haltebremse. Führerstand: Lokdisplay BR 146/185 neu aufgebaut, Anzeigen bei Nacht lesbarer. Multiplayer: weniger Datenverkehr.",
+ "manifest": "manifests/b69-2882916-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b67-a0d1fcd",
-   "build": 67,
-   "manifest": "manifests/b67-a0d1fcd-windows-x64.json",
-   "sha256": "8f214aa0175263d18691d5cbbd6a58cf8ca12b00792343e1c659a1fbc644a1b3",
-   "size": 106164175
+   "version": "b69-2882916",
+   "build": 69,
+   "manifest": "manifests/b69-2882916-windows-x64.json",
+   "sha256": "77c0853efed4fcfc82d8282029b82c3307a384c3ca1f9c15677781e27107a960",
+   "size": 106532515
   }
  },
  "history": [
+  {
+   "build": 69,
+   "version": "b69-2882916",
+   "date": "2026-12-05",
+   "changelog": "Zug fahren: jeden Zug der Welt direkt aus einer Liste übernehmen (auch künftige reservieren). Neue durchgehende Züge RE 90 Gießen ↔ Altenkirchen und Altenkirchen → Siegen. Physik: Kupplungs-Längskräfte, Zurückrollen am Berg mit Rollüberwachung, Haltebremse. Führerstand: Lokdisplay BR 146/185 neu aufgebaut, Anzeigen bei Nacht lesbarer. Multiplayer: weniger Datenverkehr."
+  },
   {
    "build": 67,
    "version": "b67-a0d1fcd",
@@ -131,12 +137,6 @@
    "version": "b49-b153b57",
    "date": "2026-12-02",
    "changelog": "ICE 3 (BR 403) als Eigener Zug mit komplett neuem Führerstand und 8-teiligem Außenmodell"
-  },
-  {
-   "build": 48,
-   "version": "b48-ec666ff",
-   "date": "2026-12-02",
-   "changelog": "Sicherungskasten (Sifa/PZB/LZB) sitzt jetzt unten rechts an der Führerstandswand statt auf dem Pult"
   }
  ]
 }
