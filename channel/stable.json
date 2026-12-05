@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b77-f5d870f",
- "build": 77,
+ "version": "b78-bc088cf",
+ "build": 78,
  "date": "2026-12-05",
- "commit": "f5d870f",
- "changelog": "Neu: Spielstand speichern (Esc-Menü) und laden (Hauptmenü), nur Einzelspieler.",
- "manifest": "manifests/b77-f5d870f-windows-x64.json",
+ "commit": "bc088cf",
+ "changelog": "Korrekturen: Bahnsteigdach von unten, km-Tafeln nicht mehr auf Bahnsteigen, kompakte Meldezeile zu Fuß.",
+ "manifest": "manifests/b78-bc088cf-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b77-f5d870f",
-   "build": 77,
-   "manifest": "manifests/b77-f5d870f-windows-x64.json",
-   "sha256": "d06bb203b76306ee94064ae2e31c6851cd9c80b8c3c4c85278a6b6130f896b01",
-   "size": 106685977
+   "version": "b78-bc088cf",
+   "build": 78,
+   "manifest": "manifests/b78-bc088cf-windows-x64.json",
+   "sha256": "ae390912ee5f02ffa64db3cc80bcf5acfa75922358a0ba36a6695f6c51fffd82",
+   "size": 106688537
   }
  },
  "history": [
+  {
+   "build": 78,
+   "version": "b78-bc088cf",
+   "date": "2026-12-05",
+   "changelog": "Korrekturen: Bahnsteigdach von unten, km-Tafeln nicht mehr auf Bahnsteigen, kompakte Meldezeile zu Fuß."
+  },
   {
    "build": 77,
    "version": "b77-f5d870f",
@@ -131,12 +137,6 @@
    "version": "b58-0319ffd",
    "date": "2026-12-03",
    "changelog": "Im eigenen Stellwerk müssen Züge nicht mehr angenommen werden: Einfahranfragen sind standardmäßig aus (in den Einstellungen wieder einschaltbar)"
-  },
-  {
-   "build": 57,
-   "version": "b57-d599803",
-   "date": "2026-12-02",
-   "changelog": "Zugzielanzeiger repariert: Text richtig herum, auch von hinten lesbar, kein Flackern, besseres Layout"
   }
  ]
 }
