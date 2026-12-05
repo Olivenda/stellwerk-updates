@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b75-e24f3d1",
- "build": 75,
+ "version": "b76-0e08aef",
+ "build": 76,
  "date": "2026-12-05",
- "commit": "e24f3d1",
- "changelog": "Neu: Abfertigung mit Fahrgastwechsel je nach Andrang, Türschließen und Abfahrauftrag. Verklemmung bei überlangen Güterzügen behoben.",
- "manifest": "manifests/b75-e24f3d1-windows-x64.json",
+ "commit": "0e08aef",
+ "changelog": "Neu: Züge warten Anschlüsse ab; der Fahrdienstleiter kann das aufheben.",
+ "manifest": "manifests/b76-0e08aef-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b75-e24f3d1",
-   "build": 75,
-   "manifest": "manifests/b75-e24f3d1-windows-x64.json",
-   "sha256": "68f0dd6cc12cd9629708f26708df9009556f36c815f14a44744c96edce090b8c",
-   "size": 106597401
+   "version": "b76-0e08aef",
+   "build": 76,
+   "manifest": "manifests/b76-0e08aef-windows-x64.json",
+   "sha256": "e0d6ce9904855b848d7a7895850d253e416cd641cddd4755f8507620b9c09e62",
+   "size": 106637849
   }
  },
  "history": [
+  {
+   "build": 76,
+   "version": "b76-0e08aef",
+   "date": "2026-12-05",
+   "changelog": "Neu: Züge warten Anschlüsse ab; der Fahrdienstleiter kann das aufheben."
+  },
   {
    "build": 75,
    "version": "b75-e24f3d1",
@@ -131,12 +137,6 @@
    "version": "b56-f50e80f",
    "date": "2026-12-02",
    "changelog": "1000 Hz nur noch am gelben Ks-Hauptsignal (nicht am Vorsignal); Zeit mit + und - schneller/langsamer (auch zu Fuß und im Zug); Gleis wechseln mit T und in der Netzkarte; neuer Zuginnenraum mit Sitzgruppen, Tischen und Gepäckablagen"
-  },
-  {
-   "build": 55,
-   "version": "b55-9059c23",
-   "date": "2026-12-02",
-   "changelog": "Fahrgastmodus: bei offenen Türen einsteigen, im Zug mitfahren und aussteigen; Türen öffnen bei allen Fahrzeugen; Netzkarte mit Verbindungen auf G; Wachsam blinkt nicht und macht keinen Ton"
   }
  ]
 }
