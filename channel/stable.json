@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b76-0e08aef",
- "build": 76,
+ "version": "b77-f5d870f",
+ "build": 77,
  "date": "2026-12-05",
- "commit": "0e08aef",
- "changelog": "Neu: Züge warten Anschlüsse ab; der Fahrdienstleiter kann das aufheben.",
- "manifest": "manifests/b76-0e08aef-windows-x64.json",
+ "commit": "f5d870f",
+ "changelog": "Neu: Spielstand speichern (Esc-Menü) und laden (Hauptmenü), nur Einzelspieler.",
+ "manifest": "manifests/b77-f5d870f-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b76-0e08aef",
-   "build": 76,
-   "manifest": "manifests/b76-0e08aef-windows-x64.json",
-   "sha256": "e0d6ce9904855b848d7a7895850d253e416cd641cddd4755f8507620b9c09e62",
-   "size": 106637849
+   "version": "b77-f5d870f",
+   "build": 77,
+   "manifest": "manifests/b77-f5d870f-windows-x64.json",
+   "sha256": "d06bb203b76306ee94064ae2e31c6851cd9c80b8c3c4c85278a6b6130f896b01",
+   "size": 106685977
   }
  },
  "history": [
+  {
+   "build": 77,
+   "version": "b77-f5d870f",
+   "date": "2026-12-05",
+   "changelog": "Neu: Spielstand speichern (Esc-Menü) und laden (Hauptmenü), nur Einzelspieler."
+  },
   {
    "build": 76,
    "version": "b76-0e08aef",
@@ -131,12 +137,6 @@
    "version": "b57-d599803",
    "date": "2026-12-02",
    "changelog": "Zugzielanzeiger repariert: Text richtig herum, auch von hinten lesbar, kein Flackern, besseres Layout"
-  },
-  {
-   "build": 56,
-   "version": "b56-f50e80f",
-   "date": "2026-12-02",
-   "changelog": "1000 Hz nur noch am gelben Ks-Hauptsignal (nicht am Vorsignal); Zeit mit + und - schneller/langsamer (auch zu Fuß und im Zug); Gleis wechseln mit T und in der Netzkarte; neuer Zuginnenraum mit Sitzgruppen, Tischen und Gepäckablagen"
   }
  ]
 }
