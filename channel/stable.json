@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b72-f75c810",
- "build": 72,
+ "version": "b73-96ae25a",
+ "build": 73,
  "date": "2026-12-05",
- "commit": "f75c810",
- "changelog": "KI-Fahrdienstleiter: wählt den schnellsten statt den kürzesten Signalweg. Gießen deutlich pünktlicher.",
- "manifest": "manifests/b72-f75c810-windows-x64.json",
+ "commit": "96ae25a",
+ "changelog": "Hp 2 / Zs 3 gelten nur noch im Weichenbereich: Züge schleichen nicht mehr kilometerlang mit 40. Fehlerhafte Signal-Überfahrt in München behoben.",
+ "manifest": "manifests/b73-96ae25a-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b72-f75c810",
-   "build": 72,
-   "manifest": "manifests/b72-f75c810-windows-x64.json",
-   "sha256": "9d967b71ff94f1e89078319fd3fa92f519d5839d2fe84513c1a5d452d12e1e4b",
-   "size": 106556441
+   "version": "b73-96ae25a",
+   "build": 73,
+   "manifest": "manifests/b73-96ae25a-windows-x64.json",
+   "sha256": "a94815f0c813968be52103300b5a45d4c45b4b69cd1fcdadd5030bc71cce0b53",
+   "size": 106559001
   }
  },
  "history": [
+  {
+   "build": 73,
+   "version": "b73-96ae25a",
+   "date": "2026-12-05",
+   "changelog": "Hp 2 / Zs 3 gelten nur noch im Weichenbereich: Züge schleichen nicht mehr kilometerlang mit 40. Fehlerhafte Signal-Überfahrt in München behoben."
+  },
   {
    "build": 72,
    "version": "b72-f75c810",
@@ -131,12 +137,6 @@
    "version": "b53-009af35",
    "date": "2026-12-02",
    "changelog": "Türen am BR 423 öffnen sichtbar, Zugzielanzeiger an den Bahnsteigen mit den nächsten Zügen, Gleisbelegung wird einzeln unter dem Zug rot, mehr Details am BR 423"
-  },
-  {
-   "build": 52,
-   "version": "b52-dc7091f",
-   "date": "2026-12-02",
-   "changelog": "Neue Physik: Bremsfading, Wirbelstrombremse (ICE 3), Tunnelwiderstand, Wetter mit Schiene (nass, Laub, Eis) und Wind im Setup; Fahrzeugmodelle als glTF ladbar"
   }
  ]
 }
