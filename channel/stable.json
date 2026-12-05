@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b74-da5b602",
- "build": 74,
+ "version": "b75-e24f3d1",
+ "build": 75,
  "date": "2026-12-05",
- "commit": "da5b602",
- "changelog": "Neu: Richtungsanzeiger Zs 2 an Ausfahrsignalen.",
- "manifest": "manifests/b74-da5b602-windows-x64.json",
+ "commit": "e24f3d1",
+ "changelog": "Neu: Abfertigung mit Fahrgastwechsel je nach Andrang, Türschließen und Abfahrauftrag. Verklemmung bei überlangen Güterzügen behoben.",
+ "manifest": "manifests/b75-e24f3d1-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b74-da5b602",
-   "build": 74,
-   "manifest": "manifests/b74-da5b602-windows-x64.json",
-   "sha256": "2925abb409d5ad3330b78e41b5b62c4db11c2d96a543be72a2d2406f50c1fbc5",
-   "size": 106581529
+   "version": "b75-e24f3d1",
+   "build": 75,
+   "manifest": "manifests/b75-e24f3d1-windows-x64.json",
+   "sha256": "68f0dd6cc12cd9629708f26708df9009556f36c815f14a44744c96edce090b8c",
+   "size": 106597401
   }
  },
  "history": [
+  {
+   "build": 75,
+   "version": "b75-e24f3d1",
+   "date": "2026-12-05",
+   "changelog": "Neu: Abfertigung mit Fahrgastwechsel je nach Andrang, Türschließen und Abfahrauftrag. Verklemmung bei überlangen Güterzügen behoben."
+  },
   {
    "build": 74,
    "version": "b74-da5b602",
@@ -131,12 +137,6 @@
    "version": "b55-9059c23",
    "date": "2026-12-02",
    "changelog": "Fahrgastmodus: bei offenen Türen einsteigen, im Zug mitfahren und aussteigen; Türen öffnen bei allen Fahrzeugen; Netzkarte mit Verbindungen auf G; Wachsam blinkt nicht und macht keinen Ton"
-  },
-  {
-   "build": 54,
-   "version": "b54-92899d6",
-   "date": "2026-12-02",
-   "changelog": "Fahrstraßen, die der Spieler stellt, verschließen nur noch den eigenen Fahrweg: kein Flankenschutz, kein Durchrutschweg"
   }
  ]
 }
