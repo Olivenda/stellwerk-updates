@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b70-b0182c2",
- "build": 70,
+ "version": "b71-e986c32",
+ "build": 71,
  "date": "2026-12-05",
- "commit": "b0182c2",
- "changelog": "KI-Fdl: lange Blockade auf der Dillstrecke behoben, keine Verklemmung mehr in Altenkirchen, wartende Züge werden seltener überholt. Signale: Vorsignale folgen jetzt dem eingestellten Fahrweg (blieben z. T. auf zweimal Gelb).",
- "manifest": "manifests/b70-b0182c2-windows-x64.json",
+ "commit": "e986c32",
+ "changelog": "Vorsignale: ohne gestellten Fahrweg zeigen sie Halt erwarten statt den Begriff eines anderen Gleises.",
+ "manifest": "manifests/b71-e986c32-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b70-b0182c2",
-   "build": 70,
-   "manifest": "manifests/b70-b0182c2-windows-x64.json",
-   "sha256": "416deddea18dc2d13583ee641b3a58d287d7f7bf9a3e502a9417d36cf46e3006",
-   "size": 106536473
+   "version": "b71-e986c32",
+   "build": 71,
+   "manifest": "manifests/b71-e986c32-windows-x64.json",
+   "sha256": "9221e70fd622697f44a82a0c2cb258c0a3f7fcf73aebb15c26a9a5faf5ce0a0e",
+   "size": 106536985
   }
  },
  "history": [
+  {
+   "build": 71,
+   "version": "b71-e986c32",
+   "date": "2026-12-05",
+   "changelog": "Vorsignale: ohne gestellten Fahrweg zeigen sie Halt erwarten statt den Begriff eines anderen Gleises."
+  },
   {
    "build": 70,
    "version": "b70-b0182c2",
@@ -131,12 +137,6 @@
    "version": "b51-f0a21f3",
    "date": "2026-12-02",
    "changelog": "Der Begriff Startprogramm wird nirgends mehr angezeigt (MFA und PZB-Meldungen)"
-  },
-  {
-   "build": 50,
-   "version": "b50-0cd12f7",
-   "date": "2026-12-02",
-   "changelog": "ICE-Führerstand: Fahrzeugdiagnose und Startprogramm-Anzeige entfernt, Fahrdisplay größer, Kombihebel rechts"
   }
  ]
 }
