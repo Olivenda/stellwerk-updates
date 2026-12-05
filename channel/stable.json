@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b71-e986c32",
- "build": 71,
+ "version": "b72-f75c810",
+ "build": 72,
  "date": "2026-12-05",
- "commit": "e986c32",
- "changelog": "Vorsignale: ohne gestellten Fahrweg zeigen sie Halt erwarten statt den Begriff eines anderen Gleises.",
- "manifest": "manifests/b71-e986c32-windows-x64.json",
+ "commit": "f75c810",
+ "changelog": "KI-Fahrdienstleiter: wählt den schnellsten statt den kürzesten Signalweg. Gießen deutlich pünktlicher.",
+ "manifest": "manifests/b72-f75c810-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b71-e986c32",
-   "build": 71,
-   "manifest": "manifests/b71-e986c32-windows-x64.json",
-   "sha256": "9221e70fd622697f44a82a0c2cb258c0a3f7fcf73aebb15c26a9a5faf5ce0a0e",
-   "size": 106536985
+   "version": "b72-f75c810",
+   "build": 72,
+   "manifest": "manifests/b72-f75c810-windows-x64.json",
+   "sha256": "9d967b71ff94f1e89078319fd3fa92f519d5839d2fe84513c1a5d452d12e1e4b",
+   "size": 106556441
   }
  },
  "history": [
+  {
+   "build": 72,
+   "version": "b72-f75c810",
+   "date": "2026-12-05",
+   "changelog": "KI-Fahrdienstleiter: wählt den schnellsten statt den kürzesten Signalweg. Gießen deutlich pünktlicher."
+  },
   {
    "build": 71,
    "version": "b71-e986c32",
@@ -131,12 +137,6 @@
    "version": "b52-dc7091f",
    "date": "2026-12-02",
    "changelog": "Neue Physik: Bremsfading, Wirbelstrombremse (ICE 3), Tunnelwiderstand, Wetter mit Schiene (nass, Laub, Eis) und Wind im Setup; Fahrzeugmodelle als glTF ladbar"
-  },
-  {
-   "build": 51,
-   "version": "b51-f0a21f3",
-   "date": "2026-12-02",
-   "changelog": "Der Begriff Startprogramm wird nirgends mehr angezeigt (MFA und PZB-Meldungen)"
   }
  ]
 }
