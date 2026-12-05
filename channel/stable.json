@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b73-96ae25a",
- "build": 73,
+ "version": "b74-da5b602",
+ "build": 74,
  "date": "2026-12-05",
- "commit": "96ae25a",
- "changelog": "Hp 2 / Zs 3 gelten nur noch im Weichenbereich: Züge schleichen nicht mehr kilometerlang mit 40. Fehlerhafte Signal-Überfahrt in München behoben.",
- "manifest": "manifests/b73-96ae25a-windows-x64.json",
+ "commit": "da5b602",
+ "changelog": "Neu: Richtungsanzeiger Zs 2 an Ausfahrsignalen.",
+ "manifest": "manifests/b74-da5b602-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b73-96ae25a",
-   "build": 73,
-   "manifest": "manifests/b73-96ae25a-windows-x64.json",
-   "sha256": "a94815f0c813968be52103300b5a45d4c45b4b69cd1fcdadd5030bc71cce0b53",
-   "size": 106559001
+   "version": "b74-da5b602",
+   "build": 74,
+   "manifest": "manifests/b74-da5b602-windows-x64.json",
+   "sha256": "2925abb409d5ad3330b78e41b5b62c4db11c2d96a543be72a2d2406f50c1fbc5",
+   "size": 106581529
   }
  },
  "history": [
+  {
+   "build": 74,
+   "version": "b74-da5b602",
+   "date": "2026-12-05",
+   "changelog": "Neu: Richtungsanzeiger Zs 2 an Ausfahrsignalen."
+  },
   {
    "build": 73,
    "version": "b73-96ae25a",
@@ -131,12 +137,6 @@
    "version": "b54-92899d6",
    "date": "2026-12-02",
    "changelog": "Fahrstraßen, die der Spieler stellt, verschließen nur noch den eigenen Fahrweg: kein Flankenschutz, kein Durchrutschweg"
-  },
-  {
-   "build": 53,
-   "version": "b53-009af35",
-   "date": "2026-12-02",
-   "changelog": "Türen am BR 423 öffnen sichtbar, Zugzielanzeiger an den Bahnsteigen mit den nächsten Zügen, Gleisbelegung wird einzeln unter dem Zug rot, mehr Details am BR 423"
   }
  ]
 }
