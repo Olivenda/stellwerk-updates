@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b78-bc088cf",
- "build": 78,
- "date": "2026-12-05",
- "commit": "bc088cf",
- "changelog": "Korrekturen: Bahnsteigdach von unten, km-Tafeln nicht mehr auf Bahnsteigen, kompakte Meldezeile zu Fuß.",
- "manifest": "manifests/b78-bc088cf-windows-x64.json",
+ "version": "b79-b14f3c1",
+ "build": 79,
+ "date": "2026-12-06",
+ "commit": "b14f3c1",
+ "changelog": "D-Weg-Freigabe korrigiert, Anschluss abwarten verbessert, Verklemmung Kreuzungsbahnhof mit Störungen behoben, Laden prüft Strecke",
+ "manifest": "manifests/b79-b14f3c1-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b78-bc088cf",
-   "build": 78,
-   "manifest": "manifests/b78-bc088cf-windows-x64.json",
-   "sha256": "ae390912ee5f02ffa64db3cc80bcf5acfa75922358a0ba36a6695f6c51fffd82",
-   "size": 106688537
+   "version": "b79-b14f3c1",
+   "build": 79,
+   "manifest": "manifests/b79-b14f3c1-windows-x64.json",
+   "sha256": "ba99dc3b1fb6bd6bb4a7fc626c0731e1c9bcfc14884d3e2ee4eecef3f9622c67",
+   "size": 106688025
   }
  },
  "history": [
+  {
+   "build": 79,
+   "version": "b79-b14f3c1",
+   "date": "2026-12-06",
+   "changelog": "D-Weg-Freigabe korrigiert, Anschluss abwarten verbessert, Verklemmung Kreuzungsbahnhof mit Störungen behoben, Laden prüft Strecke"
+  },
   {
    "build": 78,
    "version": "b78-bc088cf",
@@ -131,12 +137,6 @@
    "version": "b59-8b96e54",
    "date": "2026-12-03",
    "changelog": "Freie Zielwahl: ein beliebiges Ziel anklicken, das Stellwerk stellt die Fahrstraßen bis dorthin als Kette (jede Etappe wird wie sonst geprüft); keine Ziele-laut-Verzeichnis-Sperre mehr"
-  },
-  {
-   "build": 58,
-   "version": "b58-0319ffd",
-   "date": "2026-12-03",
-   "changelog": "Im eigenen Stellwerk müssen Züge nicht mehr angenommen werden: Einfahranfragen sind standardmäßig aus (in den Einstellungen wieder einschaltbar)"
   }
  ]
 }
