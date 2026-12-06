@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b79-b14f3c1",
- "build": 79,
+ "version": "b80-a358447",
+ "build": 80,
  "date": "2026-12-06",
- "commit": "b14f3c1",
- "changelog": "D-Weg-Freigabe korrigiert, Anschluss abwarten verbessert, Verklemmung Kreuzungsbahnhof mit Störungen behoben, Laden prüft Strecke",
- "manifest": "manifests/b79-b14f3c1-windows-x64.json",
+ "commit": "a358447",
+ "changelog": "Neue Fahrzeuge (LINT 41, FLIRT 3, Nah-/Containergüterzug), bessere Fahrplan-Umläufe und Spawn-Zeiten, Stelltisch Gießen ESTW-UZ und Hamburg Hbf neu geordnet",
+ "manifest": "manifests/b80-a358447-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b79-b14f3c1",
-   "build": 79,
-   "manifest": "manifests/b79-b14f3c1-windows-x64.json",
-   "sha256": "ba99dc3b1fb6bd6bb4a7fc626c0731e1c9bcfc14884d3e2ee4eecef3f9622c67",
-   "size": 106688025
+   "version": "b80-a358447",
+   "build": 80,
+   "manifest": "manifests/b80-a358447-windows-x64.json",
+   "sha256": "8a256d5b73bf9b4efd428f9da7a50139e7bba669f1d6fbd1a06164696fbbf088",
+   "size": 106720481
   }
  },
  "history": [
+  {
+   "build": 80,
+   "version": "b80-a358447",
+   "date": "2026-12-06",
+   "changelog": "Neue Fahrzeuge (LINT 41, FLIRT 3, Nah-/Containergüterzug), bessere Fahrplan-Umläufe und Spawn-Zeiten, Stelltisch Gießen ESTW-UZ und Hamburg Hbf neu geordnet"
+  },
   {
    "build": 79,
    "version": "b79-b14f3c1",
@@ -131,12 +137,6 @@
    "version": "b60-c3c2dc5",
    "date": "2026-12-03",
    "changelog": "Gießen-Bergwald: deutlich mehr Signale (Ausfahrsignale K und H, Zwischensignale), Rangiergleise wieder da, aufgeräumteres Gleisbild"
-  },
-  {
-   "build": 59,
-   "version": "b59-8b96e54",
-   "date": "2026-12-03",
-   "changelog": "Freie Zielwahl: ein beliebiges Ziel anklicken, das Stellwerk stellt die Fahrstraßen bis dorthin als Kette (jede Etappe wird wie sonst geprüft); keine Ziele-laut-Verzeichnis-Sperre mehr"
   }
  ]
 }
