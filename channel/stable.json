@@ -2,22 +2,28 @@
  "format": 1,
  "product": "StellwerkUndStrecke",
  "channel": "stable",
- "version": "b80-a358447",
- "build": 80,
- "date": "2026-12-06",
- "commit": "a358447",
- "changelog": "Neue Fahrzeuge (LINT 41, FLIRT 3, Nah-/Containergüterzug), bessere Fahrplan-Umläufe und Spawn-Zeiten, Stelltisch Gießen ESTW-UZ und Hamburg Hbf neu geordnet",
- "manifest": "manifests/b80-a358447-windows-x64.json",
+ "version": "b81-af3df12",
+ "build": 81,
+ "date": "2026-12-07",
+ "commit": "af3df12",
+ "changelog": "Hamburg: neue Steuerbezirke Altona und Harburg mit echtem Fahrplan, Verklemmung Wilsenroth (Limburg) behoben, Laden bricht bei unbekannter Zuggattung nicht mehr ab",
+ "manifest": "manifests/b81-af3df12-windows-x64.json",
  "platforms": {
   "windows-x64": {
-   "version": "b80-a358447",
-   "build": 80,
-   "manifest": "manifests/b80-a358447-windows-x64.json",
-   "sha256": "8a256d5b73bf9b4efd428f9da7a50139e7bba669f1d6fbd1a06164696fbbf088",
-   "size": 106720481
+   "version": "b81-af3df12",
+   "build": 81,
+   "manifest": "manifests/b81-af3df12-windows-x64.json",
+   "sha256": "cfb8ef54e745f068c9acf130e8fc83da9521afb2c4f723f5bdfdfd2a144900da",
+   "size": 107630439
   }
  },
  "history": [
+  {
+   "build": 81,
+   "version": "b81-af3df12",
+   "date": "2026-12-07",
+   "changelog": "Hamburg: neue Steuerbezirke Altona und Harburg mit echtem Fahrplan, Verklemmung Wilsenroth (Limburg) behoben, Laden bricht bei unbekannter Zuggattung nicht mehr ab"
+  },
   {
    "build": 80,
    "version": "b80-a358447",
@@ -131,12 +137,6 @@
    "version": "b61-b3a3296",
    "date": "2026-12-03",
    "changelog": "Regelmäßiger Verkehr: Fahrpläne laufen bis 12:30 (auch dünn bediente Strecken haben mehr Züge); Züge müssen nicht mehr angenommen werden, nur Gegengleis und Richtungswechsel; mehrere Verklemmungen behoben"
-  },
-  {
-   "build": 60,
-   "version": "b60-c3c2dc5",
-   "date": "2026-12-03",
-   "changelog": "Gießen-Bergwald: deutlich mehr Signale (Ausfahrsignale K und H, Zwischensignale), Rangiergleise wieder da, aufgeräumteres Gleisbild"
   }
  ]
 }
